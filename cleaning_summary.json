@@ -1,0 +1,79 @@
+{
+  "input_file": "data/orders_raw.csv",
+  "before": {
+    "n_rows": 875,
+    "n_cols": 10,
+    "missing_by_column": {
+      "OrderID": 0,
+      "CustomerName": 0,
+      "Email": 46,
+      "Country": 0,
+      "Category": 0,
+      "PaymentMethod": 0,
+      "OrderStatus": 0,
+      "Quantity": 10,
+      "OrderDate": 40,
+      "Amount": 34
+    },
+    "total_missing_cells": 130,
+    "duplicate_rows": 25
+  },
+  "after": {
+    "n_rows": 850,
+    "n_cols": 11,
+    "missing_by_column": {
+      "OrderID": 0,
+      "CustomerName": 0,
+      "Email": 0,
+      "Country": 0,
+      "Category": 0,
+      "PaymentMethod": 0,
+      "OrderStatus": 0,
+      "Quantity": 0,
+      "OrderDate": 40,
+      "Amount": 0,
+      "Flag_DuplicateOrderID": 0
+    },
+    "total_missing_cells": 40,
+    "duplicate_rows": 0
+  },
+  "log": [
+    {
+      "step": "load",
+      "detail": "Loaded 875 rows, 10 columns from data/orders_raw.csv"
+    },
+    {
+      "step": "standardize_text",
+      "detail": "Trimmed whitespace on OrderID/CustomerName; standardized name casing to Title Case"
+    },
+    {
+      "step": "normalize_categories",
+      "detail": "Mapped inconsistent spellings/casing in Country, Category, PaymentMethod, OrderStatus to canonical values"
+    },
+    {
+      "step": "parse_dates",
+      "detail": "Parsed 4 mixed date formats into a single datetime type (40 still missing/unparseable)"
+    },
+    {
+      "step": "fix_invalid_values",
+      "detail": "Corrected 17 negative Amount values (data-entry sign errors) to positive"
+    },
+    {
+      "step": "handle_missing",
+      "detail": "Imputed Quantity (median, 10 cells) and Amount (category median, 34 cells); flagged missing Email as 'MISSING' rather than fabricating; left unparseable OrderDate as null"
+    },
+    {
+      "step": "remove_duplicates",
+      "detail": "Removed 25 exact duplicate rows"
+    },
+    {
+      "step": "flag_duplicate_ids",
+      "detail": "Flagged 555 rows sharing an OrderID with another row (kept for review, not auto-removed)"
+    }
+  ],
+  "negative_amounts_fixed": 17,
+  "quantity_imputed": 10,
+  "amount_imputed": 34,
+  "duplicate_rows_removed": 25,
+  "duplicate_order_ids_flagged": 555
+}

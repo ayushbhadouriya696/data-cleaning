@@ -1,0 +1,851 @@
+OrderID,CustomerName,Email,Country,Category,PaymentMethod,OrderStatus,Quantity,OrderDate,Amount,Flag_DuplicateOrderID
+100009,Thomas Gonzalez,MISSING,United States,Apparel,Credit Card,Cancelled,6,2024-01-21,907.86,False
+100409,Robert Martin,MISSING,India,Apparel,PayPal,Cancelled,2,2024-02-09,499.4,True
+100261,Linda Moore,linda.moore34@example.com,United Kingdom,Apparel,Debit Card,Refunded,2,2024-07-17,571.22,True
+100025,Karen Smith,karen.smith36@example.com,Australia,Home & Garden,Credit Card,Pending,1,2024-02-08,204.15,False
+100345,Sarah Martin,sarah.martin87@example.com,United States,Apparel,Bank Transfer,Cancelled,1,2024-12-02,206.35,False
+100044,Linda Williams,linda.williams27@example.com,United Kingdom,Apparel,PayPal,Completed,6,2024-02-01,1700.1,True
+100310,Jennifer Jackson,jennifer.jackson63@example.com,India,Electronics,Credit Card,Cancelled,4,2024-10-10,390.56,True
+100318,John Johnson,john.johnson44@example.com,United States,Home & Garden,Credit Card,Refunded,2,2024-07-23,132.28,True
+100243,Sarah Gonzalez,sarah.gonzalez30@example.com,Canada,Sports,Credit Card,Pending,2,2024-03-30,192.88,False
+100136,Jennifer Garcia,jennifer.garcia95@example.com,United Kingdom,Beauty,Bank Transfer,Completed,4,2024-11-07,200.6,True
+100055,Elizabeth Martin,elizabeth.martin94@example.com,United Kingdom,Apparel,Credit Card,Cancelled,1,2024-02-23,271.45,False
+100144,Patricia Smith,patricia.smith57@example.com,United States,Beauty,PayPal,Completed,1,2025-03-28,149.24,False
+100198,Barbara Thomas,barbara.thomas38@example.com,Australia,Electronics,PayPal,Refunded,4,2024-05-03,571.08,False
+100263,Susan Hernandez,susan.hernandez95@example.com,Canada,Home & Garden,Bank Transfer,Completed,5,,428.91,False
+100136,Mary Miller,mary.miller41@example.com,Canada,Electronics,Credit Card,Completed,1,2024-01-07,16.53,True
+100503,Richard Williams,MISSING,United Kingdom,Apparel,Credit Card,Completed,2,2024-01-30,34.42,False
+100048,Charles Johnson,charles.johnson29@example.com,Canada,Apparel,Bank Transfer,Cancelled,5,2024-03-10,1297.05,True
+100439,Susan Taylor,MISSING,United Kingdom,Home & Garden,Debit Card,Completed,1,2025-04-17,171.15,True
+100309,Karen Miller,karen.miller35@example.com,India,Sports,Debit Card,Completed,2,2025-03-30,574.62,False
+100133,William Garcia,william.garcia65@example.com,United States,Apparel,Credit Card,Completed,5,2024-11-06,636.6,True
+100704,James Hernandez,james.hernandez61@example.com,Australia,Electronics,Credit Card,Pending,6,2025-04-19,1768.92,True
+100049,Richard Brown,richard.brown10@example.com,Canada,Apparel,PayPal,Cancelled,4,,217.2,False
+100731,Robert Williams,MISSING,India,Apparel,Credit Card,Completed,2,2024-06-19,251.22,False
+100448,James Martinez,james.martinez35@example.com,India,Electronics,Bank Transfer,Completed,5,2025-01-03,109.55,True
+100629,Jessica Rodriguez,jessica.rodriguez48@example.com,Australia,Sports,PayPal,Completed,3,2024-11-30,641.76,True
+100092,Jennifer Moore,jennifer.moore65@example.com,Canada,Sports,Credit Card,Cancelled,3,2025-04-09,564.96,True
+100422,John Hernandez,john.hernandez23@example.com,United Kingdom,Apparel,PayPal,Cancelled,2,2024-11-29,616.54,False
+100736,Karen Hernandez,karen.hernandez66@example.com,United Kingdom,Electronics,Debit Card,Pending,6,2024-02-16,309.48,False
+100343,Sarah Rodriguez,MISSING,United States,Beauty,Bank Transfer,Completed,5,2024-08-14,775.6,True
+100704,Elizabeth Jackson,elizabeth.jackson29@example.com,Canada,Electronics,Credit Card,Cancelled,5,2025-05-24,346.05,True
+100685,Barbara Williams,barbara.williams50@example.com,Canada,Beauty,PayPal,Pending,2,2024-03-10,252.8,False
+100525,Elizabeth Williams,elizabeth.williams43@example.com,India,Electronics,Debit Card,Refunded,5,2024-07-29,1237.55,True
+100463,Jessica Martinez,jessica.martinez9@example.com,Australia,Apparel,Credit Card,Refunded,3,2025-06-12,735.24,True
+100465,Jessica Moore,jessica.moore18@example.com,United States,Home & Garden,Bank Transfer,Completed,6,2024-09-21,495.06,True
+100106,John Johnson,john.johnson93@example.com,India,Apparel,Bank Transfer,Completed,3,2024-06-05,727.17,True
+100188,Mary Williams,mary.williams15@example.com,Australia,Electronics,Credit Card,Pending,2,2024-03-25,614.46,True
+100486,Robert Miller,robert.miller4@example.com,United Kingdom,Beauty,Credit Card,Cancelled,1,2025-02-07,577.36,False
+100614,Sarah Anderson,sarah.anderson92@example.com,United States,Electronics,Debit Card,Cancelled,2,2025-04-21,355.98,True
+100472,Barbara Rodriguez,barbara.rodriguez10@example.com,United States,Sports,Bank Transfer,Completed,6,2024-11-05,955.62,True
+100356,Jennifer Jones,jennifer.jones50@example.com,Canada,Beauty,Debit Card,Cancelled,6,2025-06-19,1427.52,True
+100371,Charles Jackson,charles.jackson91@example.com,Canada,Electronics,Credit Card,Completed,4,2024-01-21,232.8,False
+100428,James Wilson,james.wilson6@example.com,Australia,Beauty,Bank Transfer,Completed,1,2024-07-02,100.58,False
+100520,John Davis,john.davis65@example.com,United States,Home & Garden,Debit Card,Pending,4,2024-05-06,723.28,True
+100040,Karen Anderson,karen.anderson67@example.com,India,Beauty,Bank Transfer,Pending,6,2024-08-20,1815.42,True
+100369,Susan Davis,susan.davis69@example.com,United States,Home & Garden,Credit Card,Refunded,6,2024-08-02,169.74,False
+100642,Robert Taylor,robert.taylor36@example.com,Australia,Apparel,Credit Card,Cancelled,6,2024-09-08,479.88,False
+100546,Mary Brown,mary.brown2@example.com,United States,Sports,Debit Card,Cancelled,6,2025-03-09,1536.12,True
+100337,Sarah Lopez,sarah.lopez98@example.com,United States,Beauty,Credit Card,Completed,3,2024-02-20,306.39,False
+100015,Patricia Rodriguez,patricia.rodriguez96@example.com,United States,Home & Garden,Debit Card,Refunded,6,2024-03-21,1732.32,True
+100577,David Miller,MISSING,Canada,Home & Garden,PayPal,Cancelled,4,2024-10-20,541.0,False
+100406,James Lopez,james.lopez89@example.com,United Kingdom,Home & Garden,PayPal,Cancelled,6,2024-10-21,1039.5,True
+100296,Richard Lopez,richard.lopez15@example.com,United States,Electronics,Debit Card,Refunded,1,2024-10-12,309.43,False
+100177,Sarah Williams,sarah.williams14@example.com,Canada,Electronics,Debit Card,Completed,5,2025-02-14,1368.75,True
+100386,Patricia Taylor,patricia.taylor70@example.com,United States,Electronics,Bank Transfer,Completed,6,2025-02-12,1835.7,True
+100392,Robert Smith,robert.smith47@example.com,Australia,Sports,Debit Card,Pending,5,2024-03-13,274.45,True
+100397,Thomas Moore,thomas.moore68@example.com,Australia,Beauty,Bank Transfer,Pending,4,2024-08-30,953.12,False
+100497,Jessica Lopez,jessica.lopez25@example.com,Australia,Electronics,Credit Card,Completed,3,2024-03-21,250.65,False
+100688,Karen Lopez,karen.lopez10@example.com,Canada,Beauty,Credit Card,Pending,2,2025-02-08,627.84,True
+100070,Jessica Hernandez,jessica.hernandez5@example.com,Canada,Home & Garden,Credit Card,Cancelled,4,2024-01-25,1073.2,True
+100758,Elizabeth Rodriguez,elizabeth.rodriguez3@example.com,United States,Home & Garden,PayPal,Completed,4,2025-06-14,384.48,False
+100638,Charles Wilson,charles.wilson63@example.com,Canada,Beauty,Debit Card,Pending,1,2025-06-21,184.58,True
+100232,Jessica Martin,jessica.martin28@example.com,Australia,Beauty,Debit Card,Cancelled,5,2024-03-05,43.5,True
+100402,Jennifer Hernandez,jennifer.hernandez52@example.com,United States,Home & Garden,Credit Card,Completed,4,2024-01-09,811.68,True
+100336,Richard Williams,richard.williams49@example.com,India,Home & Garden,Debit Card,Completed,2,2024-08-26,98.44,False
+100094,William Thomas,william.thomas65@example.com,United Kingdom,Apparel,PayPal,Cancelled,5,2025-06-06,1506.2,True
+100644,Michael Williams,michael.williams74@example.com,Canada,Home & Garden,Bank Transfer,Pending,6,2025-01-07,948.96,True
+100739,David Brown,david.brown76@example.com,United States,Home & Garden,Debit Card,Pending,6,2025-05-21,49.86,False
+100462,James Moore,james.moore58@example.com,Canada,Electronics,Debit Card,Pending,4,2025-04-27,388.88,False
+100718,Richard Jackson,richard.jackson81@example.com,United States,Electronics,Bank Transfer,Completed,2,2024-11-04,46.18,True
+100623,Linda Jones,linda.jones82@example.com,United Kingdom,Sports,Debit Card,Completed,4,2024-03-17,821.32,False
+100298,Linda Hernandez,linda.hernandez64@example.com,India,Home & Garden,PayPal,Pending,2,2024-02-03,494.24,True
+100211,Robert Johnson,robert.johnson63@example.com,United Kingdom,Electronics,Credit Card,Completed,6,2024-05-09,1567.38,True
+100629,Charles Jackson,charles.jackson3@example.com,Canada,Electronics,Credit Card,Completed,3,2025-06-08,172.53,True
+100276,Jessica Jones,jessica.jones62@example.com,India,Apparel,PayPal,Refunded,6,2025-02-27,1630.74,True
+100030,James Smith,james.smith73@example.com,Canada,Sports,PayPal,Pending,6,2024-01-18,873.06,False
+100692,Charles Taylor,charles.taylor72@example.com,United States,Home & Garden,Bank Transfer,Completed,4,2025-01-22,630.96,False
+100361,William Wilson,william.wilson12@example.com,United States,Electronics,Debit Card,Completed,3,2025-02-08,516.39,True
+100630,Jessica Martinez,jessica.martinez53@example.com,United Kingdom,Apparel,Bank Transfer,Completed,5,2025-04-29,1147.85,True
+100246,James Martin,james.martin11@example.com,Canada,Electronics,Debit Card,Cancelled,6,2024-06-27,466.44,False
+100541,Linda Smith,linda.smith17@example.com,United Kingdom,Electronics,Bank Transfer,Cancelled,3,2025-04-08,31.23,False
+100250,Robert Brown,robert.brown78@example.com,Canada,Electronics,Debit Card,Refunded,2,2024-03-22,442.46,True
+100597,Sarah Thomas,sarah.thomas98@example.com,India,Beauty,Bank Transfer,Completed,3,2025-02-25,786.06,True
+100582,Barbara Davis,barbara.davis26@example.com,United States,Beauty,Bank Transfer,Completed,3,2025-05-02,445.71,False
+100511,Karen Williams,karen.williams4@example.com,United States,Electronics,PayPal,Completed,3,2025-04-29,267.9,False
+100060,Joseph Brown,joseph.brown77@example.com,India,Sports,Bank Transfer,Completed,2,2025-03-26,537.28,True
+100443,Richard Williams,richard.williams59@example.com,Canada,Electronics,Debit Card,Completed,6,2025-01-16,60.66,True
+100697,Susan Davis,susan.davis87@example.com,United Kingdom,Sports,PayPal,Pending,3,2024-06-07,169.26,True
+100319,Barbara Smith,barbara.smith8@example.com,United States,Home & Garden,Debit Card,Completed,1,2024-11-12,79.31,True
+100613,Patricia Lopez,patricia.lopez88@example.com,Canada,Home & Garden,Credit Card,Cancelled,2,2024-08-28,586.18,False
+100539,Sarah Wilson,sarah.wilson53@example.com,Canada,Electronics,Credit Card,Pending,4,2025-05-27,626.04,True
+100651,Michael Martin,michael.martin82@example.com,India,Beauty,PayPal,Cancelled,2,2024-01-22,139.32,False
+100232,John Davis,john.davis89@example.com,United States,Beauty,Credit Card,Completed,6,2024-03-14,622.02,True
+100339,Karen Rodriguez,karen.rodriguez7@example.com,United Kingdom,Home & Garden,PayPal,Completed,3,2024-10-26,534.9,True
+100655,Thomas Rodriguez,thomas.rodriguez30@example.com,India,Electronics,Credit Card,Cancelled,1,2025-01-11,39.83,False
+100636,Charles Jones,charles.jones21@example.com,India,Electronics,Credit Card,Cancelled,2,2024-09-11,304.06,True
+100053,Joseph Martin,joseph.martin10@example.com,Canada,Home & Garden,Credit Card,Completed,5,2024-11-27,610.8,False
+100697,Karen Wilson,karen.wilson12@example.com,United States,Apparel,Credit Card,Refunded,4,2025-04-24,53.0,True
+100104,Susan Garcia,susan.garcia45@example.com,United States,Electronics,Debit Card,Cancelled,1,2024-05-05,242.4,True
+100762,Mary Smith,mary.smith53@example.com,United States,Electronics,Debit Card,Cancelled,4,2024-08-23,561.68,True
+100175,Richard Rodriguez,richard.rodriguez21@example.com,Australia,Sports,Bank Transfer,Completed,3,2024-02-13,408.36,True
+100694,Karen Brown,karen.brown92@example.com,Australia,Apparel,PayPal,Pending,4,2024-06-17,180.96,True
+100429,Charles Jones,charles.jones35@example.com,Canada,Electronics,Credit Card,Completed,5,2024-02-26,669.4,True
+100404,Karen Williams,karen.williams44@example.com,United States,Sports,PayPal,Completed,6,2024-03-17,945.0,False
+100202,David Williams,david.williams66@example.com,United States,Sports,Bank Transfer,Completed,2,2025-02-06,452.66,True
+100549,Michael Smith,michael.smith46@example.com,United States,Electronics,Credit Card,Completed,5,2024-05-13,1270.9,True
+100619,Charles Lopez,charles.lopez75@example.com,Australia,Home & Garden,Debit Card,Cancelled,5,,1501.6,True
+100624,William Taylor,william.taylor49@example.com,Canada,Electronics,Bank Transfer,Completed,3,2024-03-25,866.16,False
+100266,Barbara Rodriguez,barbara.rodriguez84@example.com,Canada,Home & Garden,Credit Card,Pending,4,2024-02-28,427.24,True
+100492,James Lopez,james.lopez51@example.com,India,Sports,Credit Card,Refunded,2,2024-08-05,460.0,False
+100358,Richard Gonzalez,richard.gonzalez63@example.com,United States,Apparel,Credit Card,Completed,1,2024-02-08,261.34,False
+100218,Joseph Wilson,joseph.wilson50@example.com,United Kingdom,Electronics,Debit Card,Cancelled,5,2025-01-13,1224.0,True
+100038,Thomas Jackson,thomas.jackson70@example.com,United Kingdom,Apparel,Debit Card,Pending,1,,172.52,False
+100596,Karen Taylor,karen.taylor72@example.com,Canada,Apparel,PayPal,Cancelled,2,2024-01-25,255.62,False
+100546,Michael Taylor,michael.taylor70@example.com,United States,Apparel,Debit Card,Completed,3,2024-07-18,588.54,True
+100398,Michael Rodriguez,michael.rodriguez86@example.com,United States,Apparel,Credit Card,Pending,5,2024-07-22,1122.25,False
+100665,Sarah Williams,sarah.williams34@example.com,United States,Home & Garden,PayPal,Pending,6,2024-12-07,340.8,True
+100699,Patricia Smith,patricia.smith9@example.com,Australia,Sports,Credit Card,Completed,1,2024-06-18,54.82,False
+100688,Jennifer Jones,jennifer.jones51@example.com,United States,Home & Garden,PayPal,Completed,5,2024-02-24,1153.85,True
+100131,Elizabeth Davis,elizabeth.davis51@example.com,United States,Apparel,PayPal,Refunded,2,2025-06-02,174.0,False
+100574,Jennifer Jones,jennifer.jones56@example.com,Canada,Apparel,Debit Card,Refunded,4,2024-04-15,158.56,True
+100694,Patricia Hernandez,patricia.hernandez36@example.com,United States,Electronics,Bank Transfer,Pending,1,2025-01-23,57.56,True
+100688,David Lopez,david.lopez89@example.com,United States,Sports,Debit Card,Completed,5,2025-04-27,376.05,True
+100581,Elizabeth Jackson,elizabeth.jackson11@example.com,India,Electronics,Debit Card,Completed,6,2024-11-26,407.72,True
+100362,William Williams,william.williams71@example.com,United States,Sports,Bank Transfer,Completed,4,2024-07-20,440.2,True
+100432,Barbara Martin,barbara.martin44@example.com,United Kingdom,Apparel,Debit Card,Completed,3,2024-04-15,478.74,True
+100385,Sarah Brown,sarah.brown99@example.com,Canada,Beauty,PayPal,Completed,2,2025-04-20,615.72,True
+100209,John Johnson,john.johnson69@example.com,Australia,Electronics,PayPal,Completed,2,2024-02-21,315.74,True
+100172,John Johnson,john.johnson92@example.com,India,Apparel,Credit Card,Completed,1,2025-02-12,254.67,True
+100454,Thomas Martinez,thomas.martinez84@example.com,United Kingdom,Apparel,Bank Transfer,Pending,1,2024-04-24,134.84,False
+100762,Linda Davis,MISSING,Australia,Electronics,Debit Card,Completed,4,2024-05-30,407.72,True
+100012,William Garcia,william.garcia80@example.com,United States,Sports,PayPal,Pending,6,2025-01-01,447.06,True
+100474,Mary Gonzalez,mary.gonzalez27@example.com,United Kingdom,Electronics,Credit Card,Completed,5,2024-10-01,1117.4,True
+100244,Jessica Williams,jessica.williams8@example.com,Canada,Electronics,Credit Card,Cancelled,2,2025-03-09,297.76,False
+100305,Jessica Moore,jessica.moore95@example.com,Canada,Home & Garden,PayPal,Pending,5,2025-03-04,571.35,True
+100034,Joseph Taylor,joseph.taylor41@example.com,Australia,Apparel,Debit Card,Completed,6,2025-04-15,1412.58,False
+100047,Michael Hernandez,michael.hernandez94@example.com,India,Electronics,Bank Transfer,Completed,5,2025-04-19,1140.45,False
+100493,Karen Lopez,karen.lopez40@example.com,United States,Electronics,PayPal,Completed,6,2024-09-26,491.64,True
+100200,David Davis,david.davis70@example.com,Australia,Home & Garden,Bank Transfer,Pending,5,2025-02-13,1254.65,True
+100291,Elizabeth Martinez,elizabeth.martinez97@example.com,United States,Beauty,Credit Card,Pending,3,2025-03-01,740.55,True
+100438,Patricia Jackson,patricia.jackson63@example.com,United Kingdom,Apparel,Bank Transfer,Completed,1,2025-03-29,100.68,True
+100565,Thomas Brown,thomas.brown43@example.com,India,Home & Garden,Bank Transfer,Pending,2,2025-06-26,387.92,False
+100583,John Martinez,MISSING,United Kingdom,Apparel,Debit Card,Refunded,1,2024-11-21,45.55,True
+100048,Richard Taylor,richard.taylor99@example.com,India,Electronics,Bank Transfer,Completed,3,2025-06-16,272.67,True
+100573,Mary Miller,mary.miller92@example.com,Canada,Apparel,Debit Card,Completed,3,2024-05-02,299.76,True
+100688,Karen Martin,karen.martin57@example.com,United Kingdom,Beauty,Credit Card,Completed,2,2024-05-15,452.36,True
+100280,Michael Davis,michael.davis67@example.com,United States,Apparel,Credit Card,Completed,3,2025-04-03,267.03,True
+100271,Michael Hernandez,michael.hernandez74@example.com,United States,Beauty,Bank Transfer,Completed,1,2024-07-12,269.03,True
+100201,Michael Rodriguez,michael.rodriguez63@example.com,United States,Apparel,Credit Card,Completed,5,2025-06-09,1369.9,True
+100356,Karen Smith,karen.smith38@example.com,Australia,Apparel,Debit Card,Cancelled,3,2025-05-21,220.83,True
+100413,Charles Rodriguez,charles.rodriguez67@example.com,United Kingdom,Apparel,Bank Transfer,Completed,1,2024-07-21,67.37,True
+100331,Linda Johnson,linda.johnson43@example.com,Canada,Beauty,Credit Card,Completed,6,2024-10-20,379.86,True
+100643,Sarah Rodriguez,sarah.rodriguez44@example.com,India,Beauty,Credit Card,Pending,5,2024-03-18,1502.4,True
+100141,David Moore,david.moore22@example.com,Canada,Electronics,Credit Card,Cancelled,6,2024-12-01,1301.46,False
+100526,Elizabeth Jackson,elizabeth.jackson93@example.com,Australia,Electronics,Debit Card,Cancelled,2,2025-04-05,226.16,True
+100446,Mary Brown,mary.brown31@example.com,Canada,Home & Garden,Credit Card,Completed,3,2024-02-06,686.13,False
+100007,Michael Taylor,michael.taylor15@example.com,United Kingdom,Home & Garden,Debit Card,Completed,3,2024-04-10,581.14,True
+100432,Linda Davis,linda.davis98@example.com,United Kingdom,Home & Garden,Debit Card,Pending,3,2025-05-14,779.61,True
+100084,Barbara Jones,barbara.jones21@example.com,United Kingdom,Electronics,Credit Card,Refunded,1,2024-05-24,71.63,True
+100204,Sarah Martin,sarah.martin16@example.com,United States,Sports,Credit Card,Pending,6,2024-10-24,655.38,False
+100190,Charles Martinez,charles.martinez45@example.com,United Kingdom,Electronics,Credit Card,Cancelled,5,2024-04-04,428.05,True
+100617,Sarah Smith,sarah.smith59@example.com,Canada,Home & Garden,Debit Card,Completed,5,2025-01-03,696.75,True
+100620,Karen Williams,karen.williams86@example.com,Canada,Apparel,Credit Card,Pending,6,2024-09-07,970.02,False
+100723,Mary Martin,mary.martin78@example.com,United Kingdom,Electronics,PayPal,Completed,4,2025-03-22,976.56,False
+100066,Susan Garcia,susan.garcia9@example.com,Canada,Apparel,Debit Card,Pending,2,2024-02-13,596.78,True
+100316,Susan Martinez,susan.martinez62@example.com,United States,Electronics,PayPal,Completed,3,2024-12-30,868.89,True
+100104,John Martin,john.martin17@example.com,Australia,Electronics,Credit Card,Cancelled,4,2024-04-12,77.52,True
+100126,Patricia Lopez,patricia.lopez31@example.com,United States,Apparel,Credit Card,Cancelled,1,2025-01-31,219.12,True
+100214,Mary Thomas,mary.thomas91@example.com,United States,Sports,PayPal,Cancelled,3,2024-04-30,105.57,False
+100027,Michael Rodriguez,MISSING,India,Electronics,PayPal,Pending,2,2024-08-11,405.8,False
+100258,Robert Anderson,robert.anderson33@example.com,United States,Home & Garden,Credit Card,Cancelled,3,2024-09-26,563.49,False
+100547,Jennifer Gonzalez,jennifer.gonzalez97@example.com,India,Home & Garden,Bank Transfer,Completed,5,2024-02-08,1345.1,True
+100353,William Lopez,william.lopez46@example.com,United States,Electronics,Credit Card,Completed,4,2024-03-15,539.2,False
+100438,William Davis,william.davis94@example.com,Canada,Apparel,PayPal,Pending,2,2025-04-30,203.26,True
+100020,Karen Thomas,karen.thomas22@example.com,India,Electronics,Credit Card,Completed,1,,100.95,True
+100665,Karen Lopez,karen.lopez47@example.com,Canada,Electronics,Bank Transfer,Completed,4,2024-03-02,810.68,True
+100424,Elizabeth Lopez,elizabeth.lopez31@example.com,United Kingdom,Home & Garden,Credit Card,Completed,1,2024-11-13,316.62,True
+100291,Mary Hernandez,mary.hernandez28@example.com,United Kingdom,Home & Garden,Credit Card,Completed,5,2024-07-20,1384.4,True
+100593,John Lopez,john.lopez36@example.com,Canada,Home & Garden,PayPal,Pending,6,2025-05-04,55.5,True
+100382,Sarah Brown,sarah.brown49@example.com,United States,Electronics,Bank Transfer,Completed,1,2025-04-03,211.35,True
+100058,Robert Taylor,robert.taylor59@example.com,United States,Home & Garden,Debit Card,Pending,4,2024-04-24,361.88,False
+100228,Sarah Jones,sarah.jones34@example.com,India,Beauty,PayPal,Cancelled,5,2025-06-01,718.2,True
+100145,Robert Wilson,robert.wilson4@example.com,India,Electronics,Debit Card,Pending,2,2024-02-12,617.52,False
+100455,Barbara Gonzalez,barbara.gonzalez1@example.com,India,Electronics,Debit Card,Cancelled,3,2025-02-20,418.44,True
+100700,Thomas Rodriguez,thomas.rodriguez39@example.com,United States,Electronics,Credit Card,Refunded,4,2024-11-14,293.28,True
+100223,Thomas Jackson,thomas.jackson64@example.com,United States,Sports,Debit Card,Completed,6,2024-09-16,443.63,False
+100439,Jessica Rodriguez,jessica.rodriguez6@example.com,Canada,Electronics,PayPal,Completed,1,2024-02-23,202.77,True
+100318,Linda Williams,linda.williams66@example.com,United States,Beauty,Credit Card,Cancelled,5,2025-03-28,184.45,True
+100356,Linda Miller,linda.miller88@example.com,United States,Beauty,Credit Card,Completed,3,2025-01-05,384.75,True
+100705,Thomas Miller,thomas.miller94@example.com,United Kingdom,Sports,PayPal,Cancelled,3,2024-07-08,312.57,True
+100556,William Rodriguez,william.rodriguez72@example.com,United Kingdom,Sports,Bank Transfer,Completed,3,2025-02-19,747.15,True
+100308,Jennifer Davis,jennifer.davis17@example.com,United States,Home & Garden,Credit Card,Refunded,5,2024-10-18,155.15,True
+100012,Thomas Williams,thomas.williams24@example.com,United States,Sports,Credit Card,Completed,5,2024-11-22,1551.55,True
+100691,Barbara Anderson,barbara.anderson54@example.com,United States,Apparel,PayPal,Refunded,4,2024-09-23,307.72,False
+100764,Elizabeth Williams,elizabeth.williams94@example.com,Australia,Sports,Credit Card,Completed,2,2024-07-03,480.46,True
+100159,Mary Thomas,mary.thomas9@example.com,India,Beauty,Credit Card,Pending,6,2024-06-02,1843.14,False
+100234,Robert Anderson,robert.anderson74@example.com,India,Apparel,Debit Card,Cancelled,3,2024-12-12,803.91,False
+100235,James Garcia,MISSING,Canada,Electronics,Debit Card,Completed,2,2025-03-16,165.62,False
+100373,Susan Martin,susan.martin25@example.com,India,Apparel,Credit Card,Completed,3,2025-06-10,158.94,False
+100396,Robert Brown,robert.brown62@example.com,United States,Sports,Bank Transfer,Cancelled,3,2024-07-09,784.74,True
+100387,Mary Miller,mary.miller57@example.com,Australia,Home & Garden,Bank Transfer,Completed,1,2025-04-23,269.29,True
+100298,Jennifer Williams,jennifer.williams69@example.com,United States,Sports,Bank Transfer,Pending,6,2024-10-05,1123.92,True
+100732,Michael Davis,michael.davis68@example.com,Australia,Apparel,Credit Card,Pending,5,2024-12-18,91.65,False
+100761,Charles Johnson,charles.johnson1@example.com,India,Apparel,PayPal,Completed,2,2024-05-06,364.78,False
+100365,Robert Brown,robert.brown90@example.com,United States,Beauty,Credit Card,Refunded,2,2024-05-31,370.96,True
+100743,Joseph Martinez,joseph.martinez54@example.com,Australia,Home & Garden,Credit Card,Refunded,1,2024-11-10,307.2,True
+100515,Sarah Smith,sarah.smith69@example.com,Canada,Electronics,Bank Transfer,Pending,4,2024-12-04,347.72,False
+100343,Sarah Wilson,sarah.wilson5@example.com,India,Home & Garden,Credit Card,Completed,1,2024-04-23,278.33,True
+100394,Sarah Martin,sarah.martin3@example.com,United States,Home & Garden,Bank Transfer,Completed,3,2025-02-27,760.2,True
+100209,Joseph Wilson,joseph.wilson28@example.com,Canada,Apparel,Credit Card,Refunded,6,2025-01-20,934.5,True
+100368,James Davis,james.davis39@example.com,United States,Home & Garden,PayPal,Pending,5,2024-04-08,308.95,True
+100465,Elizabeth Taylor,elizabeth.taylor48@example.com,United Kingdom,Electronics,Bank Transfer,Completed,4,2024-08-18,1148.24,True
+100037,William Brown,william.brown24@example.com,India,Apparel,Bank Transfer,Cancelled,4,2024-11-15,262.88,True
+100586,Thomas Martinez,MISSING,India,Beauty,Bank Transfer,Completed,3,2024-04-02,827.97,True
+100735,Patricia Hernandez,patricia.hernandez14@example.com,United States,Sports,PayPal,Pending,1,2024-11-28,284.78,False
+100015,Barbara Garcia,barbara.garcia49@example.com,India,Beauty,Debit Card,Refunded,5,2024-05-31,958.55,True
+100082,Patricia Jackson,patricia.jackson80@example.com,Canada,Beauty,PayPal,Cancelled,4,,481.44,True
+100449,Elizabeth Davis,elizabeth.davis93@example.com,United States,Sports,Debit Card,Cancelled,5,2024-04-19,481.0,True
+100381,Barbara Thomas,barbara.thomas54@example.com,Canada,Apparel,PayPal,Completed,4,2024-02-29,971.48,True
+100089,John Smith,john.smith29@example.com,Australia,Electronics,PayPal,Pending,3,,941.88,True
+100475,Thomas Hernandez,thomas.hernandez86@example.com,United States,Apparel,Credit Card,Pending,4,2024-02-28,1066.16,True
+100347,Sarah Jackson,sarah.jackson58@example.com,India,Sports,Debit Card,Pending,2,2024-11-16,265.06,False
+100539,Mary Martin,mary.martin65@example.com,United Kingdom,Sports,Debit Card,Refunded,4,2024-11-08,312.32,True
+100119,Mary Gonzalez,mary.gonzalez26@example.com,Canada,Apparel,Bank Transfer,Pending,4,2024-12-29,259.12,False
+100121,Richard Davis,MISSING,India,Apparel,Debit Card,Completed,6,2025-04-24,976.08,False
+100350,Jennifer Lopez,jennifer.lopez81@example.com,United Kingdom,Beauty,Credit Card,Pending,2,2024-09-05,393.56,False
+100205,Jennifer Gonzalez,jennifer.gonzalez64@example.com,United Kingdom,Electronics,Bank Transfer,Pending,3,2025-01-02,51.87,True
+100742,Charles Jackson,charles.jackson82@example.com,United Kingdom,Apparel,PayPal,Cancelled,6,,121.98,True
+100085,Mary Johnson,MISSING,India,Sports,PayPal,Cancelled,2,,287.28,True
+100035,Thomas Williams,thomas.williams5@example.com,United Kingdom,Sports,Bank Transfer,Refunded,4,2024-05-11,822.52,False
+100056,Michael Martinez,michael.martinez35@example.com,India,Beauty,Credit Card,Completed,5,2024-01-28,922.9,False
+100312,William Williams,william.williams59@example.com,United States,Electronics,Debit Card,Completed,1,2024-08-22,108.65,True
+100431,Mary Brown,mary.brown5@example.com,United Kingdom,Apparel,Debit Card,Cancelled,4,2024-06-28,1060.0,False
+100240,Mary Lopez,mary.lopez80@example.com,United States,Sports,Bank Transfer,Completed,5,2024-12-27,1056.4,True
+100386,Charles Davis,charles.davis21@example.com,India,Beauty,Credit Card,Completed,1,2024-10-27,98.9,True
+100024,Barbara Gonzalez,barbara.gonzalez25@example.com,United Kingdom,Home & Garden,Bank Transfer,Completed,5,2024-10-15,917.95,True
+100321,Linda Moore,linda.moore21@example.com,United Kingdom,Apparel,Credit Card,Completed,3,2025-06-10,472.77,True
+100752,Michael Lopez,michael.lopez15@example.com,United States,Electronics,Credit Card,Cancelled,3,2024-08-12,302.88,False
+100241,John Wilson,john.wilson81@example.com,United States,Beauty,PayPal,Completed,2,2024-10-31,395.64,True
+100251,Patricia Martin,patricia.martin24@example.com,India,Electronics,PayPal,Completed,2,2024-08-01,538.5,True
+100473,Linda Miller,linda.miller25@example.com,Canada,Beauty,Credit Card,Pending,3,2024-04-24,856.74,False
+100394,Charles Jackson,charles.jackson58@example.com,United Kingdom,Home & Garden,PayPal,Completed,4,2024-06-13,762.48,True
+100216,Patricia Jones,patricia.jones67@example.com,Australia,Apparel,PayPal,Completed,4,2024-04-04,519.04,True
+100305,John Davis,john.davis39@example.com,United States,Electronics,Bank Transfer,Cancelled,6,2025-06-08,504.96,True
+100437,Richard Miller,richard.miller8@example.com,India,Home & Garden,PayPal,Completed,5,2025-06-03,888.95,False
+100297,Michael Rodriguez,michael.rodriguez35@example.com,United States,Apparel,PayPal,Completed,4,2024-08-19,613.12,False
+100239,David Lopez,MISSING,United States,Apparel,Debit Card,Cancelled,6,2024-07-03,447.36,True
+100402,Mary Thomas,mary.thomas19@example.com,United Kingdom,Beauty,Credit Card,Completed,6,2024-03-15,1755.84,True
+100354,John Moore,john.moore99@example.com,United States,Sports,Bank Transfer,Cancelled,6,2024-02-27,1228.32,True
+100442,Patricia Thomas,patricia.thomas33@example.com,United States,Sports,Credit Card,Completed,3,2025-03-11,459.09,False
+100229,Susan Garcia,susan.garcia52@example.com,United Kingdom,Home & Garden,Debit Card,Completed,1,2024-08-04,203.66,False
+100501,Michael Taylor,michael.taylor91@example.com,Canada,Electronics,Bank Transfer,Pending,5,2025-02-22,128.25,False
+100349,Elizabeth Anderson,elizabeth.anderson82@example.com,United States,Beauty,Credit Card,Completed,2,2024-10-14,281.16,True
+100129,Jessica Brown,jessica.brown24@example.com,Australia,Electronics,Credit Card,Completed,5,2024-02-09,432.75,True
+100413,Elizabeth Garcia,MISSING,Canada,Home & Garden,Bank Transfer,Refunded,6,2024-02-03,61.92,True
+100176,Sarah Rodriguez,sarah.rodriguez37@example.com,United States,Apparel,Bank Transfer,Completed,3,2024-06-04,51.15,False
+100509,Charles Jackson,charles.jackson8@example.com,Canada,Beauty,Bank Transfer,Completed,6,2024-02-21,577.36,False
+100423,Richard Rodriguez,richard.rodriguez61@example.com,United Kingdom,Home & Garden,Bank Transfer,Pending,1,2024-05-12,67.73,False
+100447,Mary Johnson,mary.johnson95@example.com,United Kingdom,Electronics,Credit Card,Cancelled,2,,626.26,True
+100625,Barbara Lopez,barbara.lopez87@example.com,Australia,Sports,Credit Card,Cancelled,4,2024-10-12,992.0,False
+100093,Joseph Miller,joseph.miller70@example.com,Canada,Electronics,PayPal,Pending,3,2024-03-09,403.5,False
+100019,Richard Jones,richard.jones68@example.com,Australia,Sports,Debit Card,Completed,4,2025-01-17,375.8,True
+100676,Sarah Anderson,sarah.anderson68@example.com,United States,Electronics,Bank Transfer,Cancelled,2,2024-08-01,461.62,True
+100200,William Martin,william.martin2@example.com,Australia,Home & Garden,PayPal,Completed,3,2025-05-05,761.73,True
+100472,Patricia Anderson,patricia.anderson49@example.com,Canada,Apparel,PayPal,Completed,4,2024-07-30,995.24,True
+100340,David Lopez,david.lopez95@example.com,United Kingdom,Electronics,Bank Transfer,Pending,1,2025-02-24,153.2,False
+100661,Thomas Wilson,thomas.wilson79@example.com,United Kingdom,Electronics,Credit Card,Completed,2,2024-12-03,229.28,False
+100491,Linda Williams,linda.williams34@example.com,India,Beauty,Credit Card,Cancelled,4,2025-06-19,1174.72,True
+100311,Thomas Anderson,thomas.anderson95@example.com,Australia,Beauty,PayPal,Cancelled,4,2024-09-25,749.28,False
+100203,Susan Martinez,susan.martinez91@example.com,United States,Sports,PayPal,Completed,1,2024-03-20,45.66,True
+100090,Linda Martinez,linda.martinez65@example.com,United States,Home & Garden,Credit Card,Completed,5,2025-04-27,114.25,True
+100697,Joseph Williams,joseph.williams42@example.com,Canada,Sports,Debit Card,Pending,2,2024-07-24,443.63,True
+100280,James Williams,james.williams10@example.com,India,Beauty,Debit Card,Cancelled,5,2025-06-25,760.15,True
+100713,James Jones,james.jones60@example.com,Canada,Electronics,Debit Card,Completed,5,2025-04-04,1302.1,True
+100738,Charles Gonzalez,charles.gonzalez37@example.com,United States,Sports,Debit Card,Refunded,3,2024-08-17,521.37,False
+100335,Michael Miller,michael.miller52@example.com,United States,Beauty,PayPal,Completed,6,2024-05-02,1287.24,True
+100677,Charles Martinez,charles.martinez78@example.com,United States,Home & Garden,PayPal,Completed,5,2024-04-26,962.85,False
+100374,Elizabeth Martin,elizabeth.martin75@example.com,United Kingdom,Beauty,PayPal,Completed,6,2024-07-25,604.08,True
+100289,Robert Garcia,robert.garcia50@example.com,Australia,Beauty,Bank Transfer,Cancelled,5,2024-08-11,48.95,False
+100472,Susan Anderson,susan.anderson82@example.com,United Kingdom,Sports,Bank Transfer,Completed,3,2024-01-30,434.52,True
+100382,Elizabeth Lopez,elizabeth.lopez51@example.com,United Kingdom,Electronics,Credit Card,Completed,2,2024-05-27,233.72,True
+100331,Michael Martin,michael.martin44@example.com,India,Electronics,PayPal,Refunded,3,2025-03-24,293.55,True
+100074,William Wilson,william.wilson83@example.com,United States,Beauty,Debit Card,Refunded,3,2024-11-21,886.35,False
+100287,James Smith,james.smith65@example.com,United States,Electronics,Debit Card,Cancelled,1,2025-05-05,83.2,False
+100063,David Martinez,david.martinez53@example.com,India,Sports,Credit Card,Pending,5,2024-09-18,566.7,False
+100352,James Hernandez,james.hernandez94@example.com,United Kingdom,Sports,Credit Card,Pending,2,2024-11-15,479.76,True
+100177,Susan Wilson,susan.wilson38@example.com,United Kingdom,Home & Garden,Bank Transfer,Completed,5,2025-04-27,857.75,True
+100569,Charles Smith,MISSING,United States,Electronics,PayPal,Cancelled,3,2025-04-23,39.22,False
+100201,Susan Johnson,MISSING,United States,Beauty,Debit Card,Completed,5,2025-01-08,1565.2,True
+100476,Jennifer Taylor,jennifer.taylor12@example.com,United States,Sports,Credit Card,Cancelled,6,2024-03-24,940.26,True
+100325,Sarah Rodriguez,sarah.rodriguez40@example.com,India,Electronics,Debit Card,Completed,3,2025-03-05,958.05,True
+100718,James Anderson,james.anderson56@example.com,United States,Electronics,Credit Card,Pending,6,2024-02-13,616.68,True
+100697,Elizabeth Hernandez,elizabeth.hernandez63@example.com,Australia,Electronics,Debit Card,Cancelled,2,2025-02-14,589.0,True
+100210,Thomas Rodriguez,thomas.rodriguez68@example.com,United Kingdom,Apparel,Debit Card,Refunded,2,2024-11-11,278.8,False
+100571,Thomas Davis,thomas.davis86@example.com,United States,Apparel,Debit Card,Cancelled,5,2024-05-23,168.8,False
+100550,Charles Anderson,charles.anderson38@example.com,United Kingdom,Electronics,Debit Card,Completed,1,2024-05-24,145.52,True
+100381,Patricia Wilson,patricia.wilson79@example.com,India,Apparel,Credit Card,Completed,6,2024-07-26,1494.78,True
+100225,Barbara Miller,barbara.miller22@example.com,Canada,Apparel,Debit Card,Cancelled,1,2025-02-05,266.83,True
+100114,Richard Wilson,richard.wilson4@example.com,United States,Electronics,PayPal,Cancelled,1,2025-03-02,114.55,True
+100208,Elizabeth Smith,MISSING,United Kingdom,Sports,Credit Card,Completed,6,2024-04-30,281.1,True
+100060,Linda Brown,linda.brown18@example.com,Australia,Electronics,PayPal,Cancelled,4,2024-07-05,344.68,True
+100690,Karen Moore,karen.moore39@example.com,United Kingdom,Electronics,Debit Card,Pending,6,2024-02-19,1626.0,False
+100575,Charles Martinez,charles.martinez52@example.com,India,Electronics,Debit Card,Refunded,3,2024-12-18,910.11,False
+100147,Charles Taylor,charles.taylor53@example.com,Australia,Electronics,Debit Card,Completed,2,2025-01-20,111.94,False
+100561,Robert Smith,robert.smith23@example.com,India,Sports,Bank Transfer,Pending,1,2025-01-29,186.79,True
+100709,David Davis,david.davis76@example.com,Canada,Electronics,PayPal,Pending,3,,535.2,False
+100520,Patricia Martinez,patricia.martinez99@example.com,United States,Apparel,PayPal,Completed,5,2024-06-06,323.8,True
+100649,Patricia Anderson,patricia.anderson61@example.com,United Kingdom,Beauty,Credit Card,Completed,3,2024-08-18,65.79,False
+100499,Michael Taylor,michael.taylor63@example.com,United States,Home & Garden,Debit Card,Completed,6,2024-09-20,783.0,False
+100237,Robert Johnson,robert.johnson96@example.com,United States,Home & Garden,Bank Transfer,Completed,5,2024-05-03,1453.1,False
+100277,Elizabeth Gonzalez,elizabeth.gonzalez75@example.com,Australia,Sports,Credit Card,Cancelled,4,2025-03-31,74.32,False
+100636,Karen Williams,karen.williams63@example.com,United States,Home & Garden,Credit Card,Pending,5,2024-07-23,1100.15,True
+100069,Charles Smith,charles.smith66@example.com,United States,Apparel,Credit Card,Pending,1,2024-05-09,39.39,True
+100366,Mary Lopez,MISSING,United States,Sports,Credit Card,Pending,1,2025-05-20,66.45,False
+100123,Barbara Garcia,barbara.garcia30@example.com,United States,Electronics,Bank Transfer,Completed,3,2024-12-22,109.02,True
+100117,David Moore,david.moore77@example.com,India,Home & Garden,PayPal,Completed,6,2025-01-21,1666.5,False
+100368,William Thomas,william.thomas67@example.com,Australia,Beauty,Bank Transfer,Completed,5,2024-08-28,1256.25,True
+100430,Charles Miller,charles.miller57@example.com,United States,Home & Garden,PayPal,Refunded,3,2024-11-19,262.11,True
+100619,James Hernandez,james.hernandez85@example.com,Australia,Beauty,PayPal,Pending,2,2025-04-12,212.22,True
+100333,Michael Moore,michael.moore37@example.com,United Kingdom,Electronics,Credit Card,Completed,3,2024-12-24,663.3,False
+100328,Mary Wilson,mary.wilson65@example.com,India,Sports,Bank Transfer,Cancelled,2,2024-09-25,122.94,False
+100676,Jennifer Garcia,jennifer.garcia67@example.com,Australia,Sports,Credit Card,Pending,1,2024-12-03,35.24,True
+100071,Elizabeth Anderson,elizabeth.anderson26@example.com,Canada,Electronics,Debit Card,Cancelled,3,2025-04-08,682.23,False
+100563,Susan Williams,susan.williams95@example.com,India,Beauty,Credit Card,Pending,2,2024-09-08,625.8,True
+100681,Karen Taylor,karen.taylor86@example.com,United Kingdom,Home & Garden,Debit Card,Pending,2,2024-02-24,331.82,False
+100552,Patricia Thomas,patricia.thomas57@example.com,India,Home & Garden,Bank Transfer,Pending,2,2024-04-28,486.18,True
+100122,Jennifer Taylor,jennifer.taylor66@example.com,Australia,Sports,Bank Transfer,Completed,2,2024-11-12,481.18,True
+100630,James Thomas,james.thomas68@example.com,United States,Beauty,PayPal,Completed,4,2025-03-07,375.84,True
+100727,Mary Hernandez,mary.hernandez21@example.com,Canada,Home & Garden,Bank Transfer,Cancelled,5,2024-12-13,574.95,False
+100750,William Garcia,william.garcia31@example.com,United States,Apparel,Bank Transfer,Pending,3,2024-09-07,823.62,True
+100271,James Moore,james.moore69@example.com,Canada,Electronics,Bank Transfer,Cancelled,2,2024-04-01,93.92,True
+100193,William Davis,william.davis26@example.com,United Kingdom,Apparel,PayPal,Cancelled,4,2025-03-27,194.64,False
+100552,Elizabeth Hernandez,elizabeth.hernandez72@example.com,United Kingdom,Apparel,PayPal,Pending,6,2025-04-26,253.14,True
+100493,Sarah Jackson,sarah.jackson16@example.com,United States,Home & Garden,Debit Card,Completed,1,2025-02-12,72.04,True
+100403,Richard Wilson,richard.wilson67@example.com,Canada,Sports,PayPal,Completed,6,2025-06-23,411.54,True
+100392,Susan Williams,susan.williams89@example.com,United Kingdom,Sports,Credit Card,Completed,6,2024-08-10,539.1,True
+100040,Thomas Smith,thomas.smith87@example.com,United Kingdom,Beauty,Credit Card,Pending,3,2025-06-11,697.47,True
+100330,Michael Davis,michael.davis20@example.com,Canada,Electronics,PayPal,Refunded,1,2024-06-23,263.84,True
+100561,Karen Garcia,karen.garcia20@example.com,United Kingdom,Electronics,Credit Card,Pending,6,2025-03-15,1870.62,True
+100033,Patricia Anderson,patricia.anderson56@example.com,India,Electronics,Bank Transfer,Cancelled,4,2024-08-28,407.72,False
+100385,Jessica Lopez,MISSING,United States,Sports,Debit Card,Completed,3,2025-01-28,781.08,True
+100129,Joseph Lopez,joseph.lopez11@example.com,United States,Home & Garden,Bank Transfer,Pending,3,2025-06-12,522.6,True
+100332,Jessica Garcia,jessica.garcia6@example.com,United States,Electronics,Debit Card,Completed,3,2024-11-02,702.6,True
+100742,Thomas Moore,thomas.moore43@example.com,United Kingdom,Beauty,PayPal,Completed,1,2024-01-23,577.36,True
+100374,William Martin,william.martin70@example.com,United Kingdom,Apparel,Credit Card,Pending,2,2025-05-17,378.32,True
+100498,Jennifer Moore,jennifer.moore58@example.com,United States,Home & Garden,Debit Card,Completed,4,2024-11-07,557.12,True
+100182,Sarah Rodriguez,sarah.rodriguez74@example.com,India,Apparel,PayPal,Completed,5,2024-08-05,1123.45,True
+100130,Charles Thomas,charles.thomas50@example.com,United States,Apparel,PayPal,Cancelled,6,2024-07-20,403.32,True
+100037,Jennifer Smith,jennifer.smith8@example.com,Australia,Apparel,Debit Card,Pending,5,2024-05-13,1542.25,True
+100127,Richard Hernandez,richard.hernandez41@example.com,United Kingdom,Home & Garden,PayPal,Pending,3,2025-04-14,254.78,False
+100361,Thomas Smith,thomas.smith90@example.com,India,Home & Garden,Credit Card,Completed,1,2024-09-13,21.39,True
+100656,John Gonzalez,MISSING,United Kingdom,Apparel,Credit Card,Completed,6,2025-01-12,263.88,True
+100008,Robert Martin,robert.martin66@example.com,United Kingdom,Apparel,Credit Card,Completed,2,,289.06,False
+100610,Sarah Smith,MISSING,Canada,Sports,Debit Card,Cancelled,5,2024-12-15,45.2,True
+100539,David Davis,david.davis52@example.com,India,Beauty,Credit Card,Refunded,4,,1080.24,True
+100377,Jennifer Gonzalez,jennifer.gonzalez73@example.com,India,Beauty,PayPal,Pending,1,2025-04-05,87.95,False
+100764,Robert Johnson,robert.johnson23@example.com,United Kingdom,Home & Garden,Bank Transfer,Pending,2,2024-09-05,478.32,True
+100463,John Davis,john.davis72@example.com,United States,Beauty,Debit Card,Completed,1,2025-01-07,577.36,True
+100644,Linda Miller,linda.miller67@example.com,United States,Home & Garden,Bank Transfer,Completed,6,2024-09-24,608.4,True
+100399,Barbara Thomas,barbara.thomas34@example.com,India,Sports,Credit Card,Completed,3,2024-08-10,295.59,True
+100211,Linda Anderson,linda.anderson68@example.com,United States,Home & Garden,Credit Card,Completed,1,2025-05-29,302.3,True
+100298,Jessica Hernandez,jessica.hernandez36@example.com,United States,Beauty,Credit Card,Cancelled,1,2024-01-09,24.7,True
+100683,Susan Anderson,susan.anderson82@example.com,Canada,Home & Garden,Bank Transfer,Completed,3,2024-11-12,711.3,False
+100464,John Taylor,john.taylor20@example.com,Canada,Beauty,Bank Transfer,Refunded,5,2024-08-06,1147.4,False
+100425,Jessica Johnson,jessica.johnson76@example.com,United States,Beauty,Credit Card,Completed,3,2024-05-02,198.54,True
+100020,William Williams,william.williams83@example.com,United Kingdom,Electronics,Bank Transfer,Completed,3,2024-07-11,188.13,True
+100076,Patricia Moore,patricia.moore84@example.com,Canada,Apparel,Credit Card,Completed,4,2024-03-16,649.48,False
+100754,Mary Jones,mary.jones46@example.com,Canada,Electronics,Debit Card,Completed,4,2024-01-13,746.88,False
+100495,Robert Martin,robert.martin38@example.com,United States,Electronics,Bank Transfer,Pending,2,2024-03-01,44.7,False
+100424,Jennifer Rodriguez,jennifer.rodriguez1@example.com,Australia,Beauty,Credit Card,Completed,3,2025-04-26,603.12,True
+100656,Mary Moore,mary.moore51@example.com,Australia,Electronics,PayPal,Completed,5,2025-06-19,1476.8,True
+100514,Karen Martin,karen.martin80@example.com,Australia,Beauty,Bank Transfer,Completed,2,,252.3,True
+100612,Barbara Martinez,barbara.martinez78@example.com,United States,Home & Garden,Credit Card,Refunded,1,2024-04-05,169.05,True
+100452,Robert Jackson,robert.jackson27@example.com,Canada,Sports,Credit Card,Completed,3,2024-03-19,291.39,False
+100612,Thomas Martin,thomas.martin53@example.com,United Kingdom,Home & Garden,Debit Card,Completed,6,2024-10-01,516.54,True
+100662,Barbara Gonzalez,barbara.gonzalez37@example.com,United States,Electronics,Debit Card,Cancelled,3,2024-10-19,331.17,False
+100050,John Jackson,john.jackson51@example.com,United States,Home & Garden,PayPal,Cancelled,5,2024-01-06,428.91,False
+100130,Robert Hernandez,robert.hernandez70@example.com,India,Apparel,Bank Transfer,Refunded,3,2025-05-22,714.3,True
+100561,Robert Anderson,robert.anderson52@example.com,Australia,Electronics,PayPal,Pending,5,2024-07-23,963.35,True
+100320,Elizabeth Anderson,elizabeth.anderson86@example.com,Canada,Sports,PayPal,Pending,2,2025-06-04,115.18,False
+100211,Sarah Hernandez,sarah.hernandez47@example.com,India,Apparel,Credit Card,Completed,6,2024-07-21,1089.3,True
+100597,Linda Wilson,linda.wilson56@example.com,United States,Electronics,PayPal,Completed,5,2025-05-26,407.72,True
+100653,Elizabeth Taylor,elizabeth.taylor88@example.com,United Kingdom,Beauty,Debit Card,Completed,3,2024-01-27,677.13,True
+100525,Barbara Rodriguez,barbara.rodriguez2@example.com,United States,Sports,Bank Transfer,Pending,5,2024-12-28,1112.85,True
+100362,David Garcia,david.garcia27@example.com,Australia,Home & Garden,PayPal,Pending,3,2025-01-08,547.56,True
+100001,Michael Jones,michael.jones11@example.com,India,Beauty,Bank Transfer,Completed,4,2025-06-02,897.72,False
+100563,Elizabeth Taylor,elizabeth.taylor33@example.com,Canada,Sports,Bank Transfer,Pending,5,2024-03-13,839.1,True
+100130,Linda Rodriguez,linda.rodriguez24@example.com,India,Electronics,Bank Transfer,Completed,3,2024-09-14,639.93,True
+100134,Karen Williams,karen.williams69@example.com,Australia,Sports,PayPal,Cancelled,1,2024-08-27,141.26,False
+100232,John Taylor,john.taylor67@example.com,United Kingdom,Home & Garden,PayPal,Cancelled,2,2025-01-29,89.9,True
+100389,Elizabeth Jones,elizabeth.jones79@example.com,United States,Apparel,Bank Transfer,Cancelled,1,2024-04-17,311.68,False
+100368,David Anderson,david.anderson83@example.com,United Kingdom,Home & Garden,Bank Transfer,Completed,6,,796.26,True
+100412,William Moore,william.moore62@example.com,Canada,Electronics,PayPal,Completed,4,2024-02-29,1250.08,True
+100070,Charles Jackson,charles.jackson67@example.com,India,Electronics,Debit Card,Refunded,1,2025-06-14,318.36,True
+100604,Patricia Moore,patricia.moore59@example.com,United States,Home & Garden,Credit Card,Pending,1,2024-01-24,233.6,True
+100686,Joseph Rodriguez,joseph.rodriguez89@example.com,India,Home & Garden,Credit Card,Pending,2,2025-01-31,428.91,False
+100073,Karen Gonzalez,MISSING,United Kingdom,Electronics,Bank Transfer,Pending,1,2024-05-18,108.39,True
+100122,Linda Jones,linda.jones68@example.com,United Kingdom,Electronics,Credit Card,Cancelled,3,2024-04-09,557.52,True
+100084,Linda Martin,linda.martin71@example.com,Canada,Sports,PayPal,Completed,3,2024-12-17,259.47,True
+100089,Karen Wilson,karen.wilson2@example.com,United Kingdom,Electronics,Bank Transfer,Pending,6,2024-01-02,1480.2,True
+100635,Michael Smith,michael.smith5@example.com,Canada,Home & Garden,Bank Transfer,Completed,4,2024-07-24,58.2,False
+100466,William Brown,william.brown52@example.com,United Kingdom,Electronics,Credit Card,Completed,6,2024-04-02,1526.46,True
+100425,Joseph Wilson,joseph.wilson83@example.com,United States,Electronics,Credit Card,Completed,3,2024-08-05,515.19,True
+100116,James Anderson,james.anderson45@example.com,India,Electronics,Bank Transfer,Completed,1,2024-12-10,147.92,True
+100153,Jessica Taylor,MISSING,India,Apparel,PayPal,Pending,3,2024-05-03,166.11,False
+100095,Jennifer Garcia,jennifer.garcia62@example.com,Canada,Home & Garden,Debit Card,Completed,3,2024-05-13,410.01,True
+100007,Karen Hernandez,karen.hernandez82@example.com,United States,Beauty,Credit Card,Refunded,5,2025-06-06,426.65,True
+100380,Joseph Davis,joseph.davis78@example.com,Canada,Electronics,Debit Card,Completed,3,2024-09-29,873.99,False
+100430,John Brown,john.brown59@example.com,India,Home & Garden,Credit Card,Cancelled,3,2024-06-21,428.91,True
+100253,Susan Martin,susan.martin62@example.com,United States,Apparel,Debit Card,Completed,4,2025-03-24,903.08,True
+100622,John Jackson,john.jackson85@example.com,United States,Home & Garden,Bank Transfer,Completed,1,2024-11-05,91.83,False
+100116,Robert Johnson,robert.johnson49@example.com,Australia,Home & Garden,PayPal,Completed,4,,656.6,True
+100120,Susan Jones,susan.jones67@example.com,India,Electronics,Credit Card,Cancelled,3,,139.62,True
+100064,Thomas Gonzalez,thomas.gonzalez25@example.com,United States,Apparel,Bank Transfer,Completed,3,2024-12-01,543.39,True
+100485,Karen Jones,karen.jones20@example.com,United States,Home & Garden,Debit Card,Pending,6,,1624.02,False
+100262,Linda Williams,linda.williams22@example.com,Canada,Home & Garden,Credit Card,Cancelled,3,2025-06-04,495.3,False
+100513,Barbara Smith,barbara.smith2@example.com,United Kingdom,Beauty,PayPal,Pending,2,2025-02-20,341.94,False
+100439,David Martinez,david.martinez6@example.com,Australia,Sports,Bank Transfer,Completed,6,2024-01-11,176.16,True
+100614,Charles Williams,charles.williams13@example.com,Australia,Electronics,PayPal,Completed,2,2025-05-23,53.9,True
+100388,James Taylor,james.taylor28@example.com,Canada,Sports,Bank Transfer,Refunded,2,2024-02-10,412.3,False
+100639,Michael Jones,michael.jones44@example.com,United States,Sports,Bank Transfer,Pending,2,2024-12-27,74.68,False
+100286,Karen Hernandez,karen.hernandez43@example.com,United States,Home & Garden,Bank Transfer,Pending,1,2024-07-05,290.31,True
+100155,William Smith,william.smith73@example.com,United Kingdom,Beauty,Debit Card,Cancelled,3,2024-09-22,237.0,True
+100361,Jessica Martin,jessica.martin9@example.com,Canada,Electronics,Credit Card,Cancelled,1,2025-04-23,216.11,True
+100044,Sarah Smith,sarah.smith34@example.com,India,Home & Garden,Debit Card,Completed,4,2025-03-31,879.92,True
+100368,Jennifer Davis,jennifer.davis46@example.com,United States,Home & Garden,PayPal,Refunded,4,2025-06-19,598.2,True
+100272,Charles Miller,charles.miller30@example.com,Canada,Home & Garden,Credit Card,Pending,6,2024-01-24,414.54,True
+100018,David Hernandez,david.hernandez44@example.com,Canada,Electronics,Bank Transfer,Pending,2,2024-06-11,333.84,True
+100603,John Johnson,john.johnson7@example.com,United States,Home & Garden,Debit Card,Refunded,1,2025-04-16,18.05,False
+100421,William Martin,william.martin36@example.com,Australia,Electronics,Debit Card,Cancelled,3,2025-05-09,439.32,True
+100182,James Thomas,james.thomas23@example.com,United Kingdom,Sports,Bank Transfer,Completed,4,2025-02-24,1091.24,True
+100325,Patricia Johnson,patricia.johnson29@example.com,United Kingdom,Apparel,Credit Card,Refunded,6,2024-01-31,1154.16,True
+100414,David Hernandez,david.hernandez92@example.com,United Kingdom,Home & Garden,Debit Card,Completed,5,2024-08-22,390.3,False
+100417,Sarah Garcia,sarah.garcia18@example.com,India,Home & Garden,Bank Transfer,Completed,3,2024-11-30,732.42,False
+100479,John Smith,john.smith47@example.com,United States,Electronics,Debit Card,Pending,5,2024-04-06,915.3,False
+100420,Barbara Smith,barbara.smith12@example.com,India,Beauty,Credit Card,Pending,6,2024-05-29,67.02,False
+100474,Linda Taylor,linda.taylor38@example.com,United Kingdom,Home & Garden,Debit Card,Refunded,1,2025-04-29,195.39,True
+100120,Robert Lopez,robert.lopez91@example.com,India,Apparel,PayPal,Completed,1,2024-04-12,59.39,True
+100042,Linda Jones,linda.jones15@example.com,United Kingdom,Apparel,Credit Card,Refunded,6,2024-11-29,1708.38,True
+100682,James Anderson,MISSING,United States,Beauty,Debit Card,Pending,1,2024-07-07,187.4,True
+100421,William Johnson,william.johnson78@example.com,United States,Apparel,Bank Transfer,Pending,2,2024-11-21,484.34,True
+100339,Robert Wilson,robert.wilson65@example.com,United States,Apparel,Bank Transfer,Completed,6,2025-06-22,1755.48,True
+100133,Elizabeth Moore,elizabeth.moore87@example.com,United States,Apparel,Bank Transfer,Pending,2,2025-05-25,350.1,True
+100527,Richard Taylor,MISSING,United Kingdom,Apparel,Credit Card,Cancelled,3,2024-02-27,72.57,False
+100455,Susan Williams,susan.williams29@example.com,United States,Beauty,PayPal,Cancelled,2,2024-10-06,465.38,True
+100716,Susan Rodriguez,susan.rodriguez51@example.com,United States,Apparel,Credit Card,Completed,1,2024-07-20,162.58,False
+100403,James Jackson,james.jackson64@example.com,Canada,Apparel,Debit Card,Pending,1,2024-08-22,15.14,True
+100067,William Miller,william.miller90@example.com,United States,Home & Garden,PayPal,Completed,2,2025-06-24,354.1,True
+100466,Thomas Hernandez,MISSING,Canada,Sports,Debit Card,Completed,5,,164.0,True
+100146,Joseph Wilson,joseph.wilson87@example.com,United States,Apparel,PayPal,Completed,3,2025-03-01,866.31,False
+100534,Patricia Martinez,patricia.martinez67@example.com,United Kingdom,Apparel,Credit Card,Completed,3,2024-06-01,266.43,True
+100447,John Johnson,john.johnson65@example.com,United States,Home & Garden,Debit Card,Completed,2,2025-03-23,598.18,True
+100632,Karen Johnson,karen.johnson3@example.com,Australia,Electronics,Debit Card,Pending,5,2025-05-04,1059.95,False
+100594,Richard Rodriguez,richard.rodriguez33@example.com,United States,Apparel,PayPal,Completed,5,2024-10-20,309.1,True
+100092,Susan Jackson,MISSING,United Kingdom,Home & Garden,Credit Card,Cancelled,5,2024-02-15,105.0,True
+100554,Charles Johnson,charles.johnson68@example.com,Canada,Apparel,Credit Card,Completed,3,2024-11-16,166.2,False
+100608,David Martin,david.martin75@example.com,United States,Home & Garden,Bank Transfer,Completed,6,2025-05-15,1672.2,False
+100276,Susan Davis,susan.davis7@example.com,Canada,Sports,Credit Card,Completed,6,2024-03-16,1584.9,True
+100312,David Davis,david.davis45@example.com,United Kingdom,Apparel,PayPal,Completed,1,2024-04-19,254.1,True
+100269,Robert Rodriguez,MISSING,Australia,Home & Garden,Credit Card,Cancelled,3,2024-10-22,824.31,False
+100300,Jennifer Rodriguez,jennifer.rodriguez26@example.com,United States,Home & Garden,Credit Card,Completed,5,2024-12-29,125.55,True
+100172,Thomas Lopez,thomas.lopez80@example.com,United States,Home & Garden,PayPal,Refunded,6,2025-05-10,331.38,True
+100032,Mary Smith,mary.smith82@example.com,United States,Beauty,Bank Transfer,Cancelled,2,2024-03-25,502.62,False
+100299,Jessica Jackson,jessica.jackson42@example.com,United States,Beauty,Debit Card,Completed,4,2024-04-07,971.6,False
+100174,Mary Johnson,mary.johnson3@example.com,United States,Beauty,PayPal,Pending,6,2025-03-02,871.44,True
+100304,William Thomas,william.thomas45@example.com,United States,Apparel,Credit Card,Cancelled,2,2024-06-21,343.98,True
+100112,Jessica Lopez,jessica.lopez44@example.com,United Kingdom,Home & Garden,Debit Card,Refunded,6,2024-08-04,318.72,False
+100314,Richard Moore,richard.moore58@example.com,United States,Apparel,Bank Transfer,Completed,6,2024-04-07,581.04,False
+100327,Karen Taylor,karen.taylor92@example.com,Canada,Sports,Debit Card,Completed,4,2025-05-06,646.12,True
+100722,Richard Wilson,MISSING,India,Sports,Bank Transfer,Completed,3,2025-04-19,458.58,True
+100593,Charles Martin,charles.martin55@example.com,Canada,Apparel,Debit Card,Refunded,2,2024-06-15,438.86,True
+100646,Karen Williams,karen.williams63@example.com,United States,Sports,Debit Card,Cancelled,1,2024-02-05,244.69,False
+100556,William Jackson,william.jackson45@example.com,United States,Beauty,Bank Transfer,Pending,5,2025-05-31,1201.85,True
+100180,Sarah Miller,sarah.miller1@example.com,United States,Electronics,Credit Card,Completed,4,2024-10-25,1230.32,False
+100150,Barbara Moore,barbara.moore80@example.com,United Kingdom,Sports,PayPal,Pending,1,2024-12-21,274.97,False
+100069,John Smith,john.smith74@example.com,Australia,Sports,Bank Transfer,Completed,4,2024-12-28,689.68,True
+100082,David Williams,david.williams65@example.com,United States,Apparel,Debit Card,Cancelled,5,2025-05-17,999.75,True
+100722,Susan Martinez,susan.martinez59@example.com,Canada,Electronics,PayPal,Pending,4,2024-02-15,1143.16,True
+100713,James Martin,MISSING,United States,Home & Garden,PayPal,Cancelled,3,2025-04-12,297.45,True
+100544,Michael Miller,michael.miller2@example.com,Canada,Apparel,Credit Card,Completed,4,2024-12-24,162.48,True
+100126,Karen Moore,karen.moore2@example.com,Australia,Beauty,PayPal,Pending,4,2024-07-26,816.88,True
+100201,David Gonzalez,david.gonzalez23@example.com,India,Apparel,Credit Card,Cancelled,5,2024-02-14,201.8,True
+100075,Susan Anderson,susan.anderson10@example.com,India,Electronics,Credit Card,Completed,5,2024-10-08,373.0,True
+100075,Mary Johnson,mary.johnson32@example.com,United Kingdom,Sports,PayPal,Pending,1,2024-04-21,163.14,True
+100427,Linda Anderson,linda.anderson68@example.com,Canada,Electronics,Debit Card,Pending,5,2025-04-10,1517.4,True
+100708,Susan Brown,susan.brown75@example.com,United Kingdom,Apparel,Bank Transfer,Refunded,5,2025-04-22,993.6,False
+100580,Susan Williams,susan.williams92@example.com,India,Beauty,Debit Card,Completed,1,2025-03-28,577.36,False
+100186,James Martin,james.martin47@example.com,United States,Home & Garden,Credit Card,Completed,1,2024-07-20,176.01,False
+100427,Michael Lopez,michael.lopez20@example.com,United Kingdom,Sports,Credit Card,Pending,6,2024-07-08,1493.22,True
+100674,Jessica Moore,jessica.moore27@example.com,India,Electronics,Credit Card,Pending,1,2024-10-17,89.78,False
+100383,Robert Hernandez,robert.hernandez31@example.com,United States,Electronics,PayPal,Cancelled,5,2024-01-08,1286.2,False
+100745,Linda Anderson,linda.anderson16@example.com,United Kingdom,Electronics,PayPal,Pending,4,2024-03-19,1088.28,False
+100111,Mary Miller,mary.miller15@example.com,Canada,Electronics,PayPal,Refunded,1,2024-10-11,293.83,False
+100106,Elizabeth Johnson,elizabeth.johnson84@example.com,United States,Apparel,Bank Transfer,Cancelled,2,2024-05-01,355.8,True
+100341,John Garcia,john.garcia74@example.com,United Kingdom,Beauty,PayPal,Completed,6,2024-06-04,412.02,False
+100089,James Brown,james.brown37@example.com,United Kingdom,Sports,Credit Card,Cancelled,2,2024-09-13,320.56,True
+100725,Karen Thomas,karen.thomas12@example.com,United States,Home & Garden,Bank Transfer,Pending,6,2024-08-19,324.42,False
+100142,Jessica Miller,jessica.miller89@example.com,India,Sports,Credit Card,Completed,3,2024-06-03,263.67,True
+100610,Charles Anderson,charles.anderson41@example.com,United Kingdom,Electronics,Debit Card,Completed,3,2024-09-11,426.9,True
+100190,Karen Brown,karen.brown65@example.com,United States,Beauty,Debit Card,Completed,5,2024-12-31,804.75,True
+100461,William Taylor,MISSING,United States,Home & Garden,Debit Card,Cancelled,1,2024-11-14,14.63,False
+100641,David Gonzalez,david.gonzalez2@example.com,United States,Home & Garden,Credit Card,Cancelled,5,2024-04-08,1036.65,False
+100637,Joseph Taylor,joseph.taylor53@example.com,United Kingdom,Sports,PayPal,Refunded,4,2024-08-17,692.08,False
+100067,John Lopez,john.lopez13@example.com,United Kingdom,Apparel,PayPal,Completed,4,2025-04-21,258.76,True
+100044,Susan Rodriguez,susan.rodriguez99@example.com,Australia,Apparel,Credit Card,Pending,6,2024-11-29,1072.02,True
+100232,Richard Hernandez,richard.hernandez3@example.com,Australia,Apparel,Credit Card,Pending,2,2024-09-17,559.52,True
+100330,Joseph Jones,joseph.jones22@example.com,United Kingdom,Beauty,Credit Card,Refunded,1,2024-08-06,28.0,True
+100703,Jessica Williams,jessica.williams92@example.com,United Kingdom,Home & Garden,PayPal,Completed,1,2024-06-08,37.87,True
+100194,Robert Lopez,robert.lopez45@example.com,Australia,Electronics,Debit Card,Pending,2,2024-08-31,480.62,False
+100609,Charles Anderson,MISSING,India,Beauty,Credit Card,Completed,4,2024-11-21,1112.8,False
+100368,John Davis,john.davis3@example.com,Canada,Home & Garden,Credit Card,Pending,3,2024-11-05,263.88,True
+100084,Barbara Johnson,barbara.johnson56@example.com,Australia,Apparel,Credit Card,Pending,5,2024-09-25,505.6,True
+100273,Mary Gonzalez,mary.gonzalez55@example.com,India,Beauty,Credit Card,Completed,4,2024-03-21,552.72,False
+100270,Susan Hernandez,susan.hernandez75@example.com,Canada,Electronics,Credit Card,Completed,5,2025-01-01,1436.15,True
+100259,Mary Williams,mary.williams54@example.com,United Kingdom,Sports,Debit Card,Cancelled,2,2025-04-05,248.38,False
+100338,Mary Martin,mary.martin55@example.com,Canada,Sports,Credit Card,Completed,2,2025-05-09,295.18,False
+100451,William Moore,william.moore99@example.com,United States,Apparel,Credit Card,Pending,1,2024-05-23,61.94,False
+100361,Jessica Miller,jessica.miller55@example.com,United Kingdom,Beauty,Bank Transfer,Completed,2,,414.6,True
+100475,Barbara Martinez,barbara.martinez49@example.com,United States,Home & Garden,PayPal,Completed,2,2024-11-06,170.76,True
+100274,Robert Brown,robert.brown50@example.com,United Kingdom,Electronics,Debit Card,Cancelled,5,2024-05-26,53.0,False
+100207,Barbara Lopez,barbara.lopez13@example.com,United States,Sports,Debit Card,Pending,5,2024-06-27,1244.4,False
+100087,Susan Lopez,susan.lopez76@example.com,United States,Home & Garden,Bank Transfer,Completed,1,2025-02-11,236.86,False
+100330,James Gonzalez,james.gonzalez68@example.com,United States,Apparel,Credit Card,Refunded,3,2024-02-21,601.9,True
+100669,Elizabeth Brown,elizabeth.brown8@example.com,United Kingdom,Apparel,Bank Transfer,Completed,2,2024-12-27,320.36,True
+100463,Sarah Anderson,sarah.anderson66@example.com,United States,Electronics,Bank Transfer,Refunded,6,2024-05-25,1197.36,True
+100405,Patricia Johnson,patricia.johnson40@example.com,Canada,Electronics,Bank Transfer,Cancelled,4,2024-08-18,475.28,True
+100239,Mary Garcia,mary.garcia34@example.com,United Kingdom,Sports,Bank Transfer,Completed,3,2024-03-13,516.27,True
+100352,Patricia Lopez,patricia.lopez55@example.com,India,Apparel,Credit Card,Pending,3,,439.62,True
+100617,Charles Davis,charles.davis75@example.com,United States,Apparel,Bank Transfer,Completed,6,2024-08-11,1341.72,True
+100168,Joseph Gonzalez,joseph.gonzalez77@example.com,United Kingdom,Apparel,PayPal,Completed,1,2024-12-19,219.9,False
+100068,Charles Brown,charles.brown56@example.com,United Kingdom,Home & Garden,Debit Card,Completed,3,2024-07-06,89.46,True
+100512,Thomas Jones,thomas.jones67@example.com,Australia,Apparel,Credit Card,Cancelled,1,2024-12-07,50.52,False
+100230,Thomas Williams,thomas.williams61@example.com,Australia,Home & Garden,PayPal,Cancelled,1,2025-01-20,15.36,False
+100334,Barbara Brown,barbara.brown91@example.com,India,Beauty,PayPal,Refunded,5,2025-02-13,1292.75,False
+100729,Linda Gonzalez,linda.gonzalez58@example.com,United Kingdom,Sports,Bank Transfer,Pending,4,2024-06-15,263.04,False
+100406,Elizabeth Rodriguez,elizabeth.rodriguez13@example.com,Australia,Apparel,PayPal,Completed,4,2024-11-19,1220.64,True
+100162,William Martin,william.martin53@example.com,India,Beauty,Debit Card,Cancelled,2,2024-08-25,244.62,False
+100364,Robert Jones,robert.jones21@example.com,United States,Beauty,Debit Card,Refunded,2,2024-02-26,331.88,False
+100365,Mary Hernandez,mary.hernandez74@example.com,United Kingdom,Home & Garden,Credit Card,Cancelled,4,2025-06-20,1149.6,True
+100594,Linda Taylor,linda.taylor52@example.com,Canada,Apparel,Credit Card,Cancelled,1,2024-07-31,315.2,True
+100545,Elizabeth Taylor,elizabeth.taylor35@example.com,India,Apparel,Credit Card,Completed,1,2024-06-29,66.42,True
+100225,Jessica Davis,jessica.davis11@example.com,United Kingdom,Electronics,PayPal,Refunded,3,2024-09-03,701.19,True
+100559,Mary Thomas,mary.thomas53@example.com,United States,Home & Garden,Debit Card,Completed,1,2024-04-10,312.24,True
+100346,Karen Garcia,karen.garcia57@example.com,United States,Home & Garden,PayPal,Pending,6,2025-01-05,958.38,False
+100604,Jennifer Miller,jennifer.miller7@example.com,India,Beauty,PayPal,Completed,4,2025-05-22,1141.0,True
+100406,Richard Jones,richard.jones21@example.com,United States,Electronics,PayPal,Cancelled,3,2024-12-03,708.45,True
+100251,Barbara Jackson,barbara.jackson36@example.com,United States,Apparel,PayPal,Cancelled,2,,123.08,True
+100514,Jennifer Martin,jennifer.martin8@example.com,Australia,Beauty,Credit Card,Cancelled,1,,577.36,True
+100638,Thomas Davis,thomas.davis7@example.com,United States,Apparel,Bank Transfer,Completed,6,2024-05-18,1896.18,True
+100215,Jennifer Anderson,jennifer.anderson64@example.com,United States,Home & Garden,Credit Card,Completed,6,2025-04-12,444.06,False
+100085,Susan Jackson,susan.jackson88@example.com,United States,Electronics,PayPal,Cancelled,6,2024-12-01,1178.16,True
+100498,Charles Hernandez,charles.hernandez43@example.com,United Kingdom,Beauty,Bank Transfer,Pending,6,2024-04-04,794.58,True
+100221,Sarah Lopez,sarah.lopez48@example.com,Australia,Apparel,Credit Card,Pending,1,2024-12-02,130.44,True
+100163,Susan Rodriguez,susan.rodriguez33@example.com,United Kingdom,Home & Garden,Credit Card,Cancelled,5,2024-10-05,1367.05,True
+100634,Jessica Garcia,jessica.garcia80@example.com,India,Beauty,Debit Card,Pending,3,2024-09-19,430.62,False
+100202,Karen Miller,karen.miller43@example.com,United Kingdom,Beauty,Credit Card,Completed,6,2025-05-02,1701.72,True
+100433,Richard Rodriguez,richard.rodriguez5@example.com,Canada,Electronics,Debit Card,Pending,1,2024-04-07,283.21,False
+100114,Susan Miller,susan.miller82@example.com,United States,Electronics,Bank Transfer,Pending,4,,218.72,True
+100169,John Garcia,john.garcia48@example.com,United States,Electronics,Credit Card,Refunded,1,2025-01-28,180.32,False
+100673,Elizabeth Jones,elizabeth.jones41@example.com,Canada,Home & Garden,Credit Card,Completed,3,2024-09-06,340.86,True
+100713,Elizabeth Jones,elizabeth.jones80@example.com,Canada,Apparel,Debit Card,Pending,1,2025-02-19,74.41,True
+100090,David Gonzalez,david.gonzalez56@example.com,Canada,Sports,Credit Card,Cancelled,4,2025-01-01,815.72,True
+100175,Jessica Lopez,jessica.lopez28@example.com,United Kingdom,Apparel,Bank Transfer,Pending,1,2024-03-05,79.37,True
+100143,Patricia Jones,patricia.jones61@example.com,Canada,Home & Garden,PayPal,Refunded,4,2025-05-08,577.04,False
+100583,Richard Garcia,richard.garcia67@example.com,United Kingdom,Sports,Debit Card,Completed,6,2025-02-16,1515.6,True
+100163,Patricia Thomas,patricia.thomas69@example.com,Canada,Electronics,PayPal,Pending,5,2024-01-29,829.7,True
+100179,Patricia Jones,patricia.jones51@example.com,United States,Sports,PayPal,Cancelled,4,2025-05-21,700.8,False
+100618,Robert Davis,robert.davis43@example.com,India,Sports,Credit Card,Completed,3,2024-06-18,200.19,False
+100064,Richard Rodriguez,richard.rodriguez49@example.com,India,Apparel,Bank Transfer,Pending,3,2025-01-17,378.32,True
+100068,Charles Moore,charles.moore63@example.com,United Kingdom,Sports,Credit Card,Completed,4,2025-05-25,896.16,True
+100419,William Williams,william.williams42@example.com,United Kingdom,Electronics,Debit Card,Pending,1,2024-12-25,259.73,True
+100018,John Smith,john.smith64@example.com,Canada,Home & Garden,Bank Transfer,Pending,3,2024-01-31,798.21,True
+100086,Barbara Williams,barbara.williams51@example.com,Australia,Beauty,Bank Transfer,Refunded,5,2024-11-05,1569.1,False
+100095,Sarah Davis,sarah.davis78@example.com,United Kingdom,Sports,PayPal,Completed,2,2025-04-18,70.54,True
+100019,David Garcia,david.garcia36@example.com,India,Electronics,Bank Transfer,Pending,2,2024-05-28,380.96,True
+100394,Charles Taylor,charles.taylor77@example.com,Canada,Apparel,Bank Transfer,Completed,2,2025-05-16,514.62,True
+100039,John Taylor,john.taylor40@example.com,Canada,Electronics,Credit Card,Cancelled,3,2024-01-01,237.87,False
+100255,Joseph Jackson,joseph.jackson23@example.com,United States,Sports,Credit Card,Completed,3,2025-06-10,359.97,False
+100177,Barbara Jackson,barbara.jackson17@example.com,Australia,Home & Garden,Bank Transfer,Refunded,6,2025-01-14,1798.26,True
+100705,Robert Davis,robert.davis68@example.com,India,Beauty,Credit Card,Cancelled,3,2024-08-01,652.35,True
+100201,John Moore,john.moore12@example.com,Canada,Apparel,PayPal,Completed,4,2025-06-03,1002.32,True
+100218,James Smith,james.smith62@example.com,United States,Electronics,Credit Card,Completed,5,2024-02-22,1093.2,True
+100221,William Lopez,william.lopez8@example.com,Canada,Home & Garden,Bank Transfer,Completed,3,2024-10-26,280.17,True
+100733,Charles Thomas,charles.thomas96@example.com,India,Apparel,Bank Transfer,Pending,6,2024-08-04,1244.76,True
+100434,David Taylor,david.taylor98@example.com,United Kingdom,Home & Garden,PayPal,Pending,5,2025-05-01,1216.0,False
+100633,Patricia Thomas,patricia.thomas45@example.com,United States,Electronics,PayPal,Completed,2,2024-02-28,511.54,False
+100094,Richard Jones,richard.jones45@example.com,United Kingdom,Electronics,PayPal,Cancelled,6,2024-09-21,1183.62,True
+100120,Patricia Martin,patricia.martin5@example.com,United States,Electronics,Credit Card,Cancelled,1,2024-08-03,281.45,True
+100155,Karen Taylor,karen.taylor85@example.com,Canada,Electronics,Credit Card,Cancelled,2,2024-03-20,605.66,True
+100673,Barbara Martin,barbara.martin62@example.com,United States,Home & Garden,Credit Card,Completed,4,2025-03-30,906.68,True
+100308,Patricia Jones,patricia.jones48@example.com,Australia,Sports,Debit Card,Pending,4,2024-08-07,930.08,True
+100720,Mary Wilson,mary.wilson94@example.com,United States,Home & Garden,Bank Transfer,Pending,3,2024-07-05,178.86,False
+100500,Joseph Johnson,joseph.johnson19@example.com,Australia,Electronics,Bank Transfer,Pending,5,2024-08-04,120.95,True
+100351,Thomas Miller,thomas.miller62@example.com,United States,Sports,Bank Transfer,Refunded,2,2024-06-10,134.3,False
+100306,Patricia Jackson,patricia.jackson8@example.com,Canada,Home & Garden,Debit Card,Completed,4,2024-01-05,1245.28,True
+100755,David Jones,david.jones51@example.com,United States,Home & Garden,Debit Card,Refunded,4,2024-12-04,941.12,False
+100491,Karen Taylor,karen.taylor13@example.com,India,Sports,Bank Transfer,Pending,5,2024-01-09,1234.8,True
+100313,Richard Davis,richard.davis94@example.com,Australia,Home & Garden,Bank Transfer,Pending,5,2024-05-05,1296.2,False
+100656,Barbara Hernandez,barbara.hernandez43@example.com,India,Beauty,Debit Card,Cancelled,6,2025-01-13,49.26,True
+100367,Charles Moore,charles.moore70@example.com,Australia,Home & Garden,Credit Card,Cancelled,6,,1681.56,False
+100250,Sarah Martin,sarah.martin11@example.com,Australia,Apparel,Credit Card,Pending,2,2025-04-05,355.56,True
+100682,Mary Anderson,mary.anderson62@example.com,United States,Beauty,Debit Card,Pending,3,2024-10-01,583.62,True
+100640,James Gonzalez,james.gonzalez60@example.com,United States,Electronics,Credit Card,Cancelled,2,2024-11-24,577.58,False
+100291,Michael Davis,michael.davis36@example.com,United States,Electronics,Credit Card,Completed,5,2025-05-26,760.15,True
+100440,Jennifer Wilson,jennifer.wilson79@example.com,Australia,Sports,Credit Card,Pending,1,2024-08-20,443.63,True
+100290,Susan Garcia,susan.garcia71@example.com,India,Apparel,Credit Card,Cancelled,1,2025-03-03,56.4,False
+100556,Mary Gonzalez,mary.gonzalez39@example.com,United Kingdom,Sports,Credit Card,Pending,3,2024-05-21,862.32,True
+100292,Susan Hernandez,susan.hernandez16@example.com,United States,Home & Garden,Credit Card,Refunded,2,2025-05-24,62.74,False
+100123,James Wilson,james.wilson11@example.com,United States,Beauty,Bank Transfer,Cancelled,3,2024-12-16,354.3,True
+100266,William Wilson,william.wilson78@example.com,Canada,Apparel,Credit Card,Completed,1,2024-06-01,204.02,True
+100241,Thomas Wilson,thomas.wilson56@example.com,Australia,Electronics,Bank Transfer,Completed,3,2025-03-22,71.67,True
+100545,William Miller,MISSING,United Kingdom,Beauty,Debit Card,Cancelled,6,2024-05-11,1176.96,True
+100070,Jennifer Thomas,jennifer.thomas73@example.com,United States,Sports,PayPal,Refunded,1,2024-04-11,77.8,True
+100208,Mary Jones,mary.jones55@example.com,United Kingdom,Home & Garden,PayPal,Pending,4,,526.6,True
+100306,Susan Taylor,susan.taylor39@example.com,United States,Electronics,PayPal,Refunded,6,2024-12-30,335.34,True
+100329,Patricia Anderson,patricia.anderson53@example.com,United States,Electronics,Debit Card,Refunded,2,2024-05-22,123.96,False
+100326,Sarah Jones,sarah.jones8@example.com,United Kingdom,Electronics,Bank Transfer,Refunded,5,2025-02-09,1435.45,False
+100236,Michael Anderson,michael.anderson46@example.com,United States,Home & Garden,PayPal,Completed,4,2025-03-26,526.92,True
+100037,Linda Jackson,linda.jackson85@example.com,India,Apparel,Credit Card,Pending,6,2024-07-05,1335.12,True
+100108,Susan Taylor,susan.taylor92@example.com,United Kingdom,Home & Garden,Bank Transfer,Completed,6,2025-04-12,548.7,False
+100239,Joseph Taylor,joseph.taylor73@example.com,India,Sports,Credit Card,Cancelled,1,2025-05-21,248.14,True
+100372,Charles Gonzalez,charles.gonzalez93@example.com,Australia,Electronics,Bank Transfer,Cancelled,6,2024-02-02,170.82,False
+100405,Richard Anderson,richard.anderson72@example.com,Canada,Home & Garden,Credit Card,Cancelled,4,2024-05-25,1157.72,True
+100548,Robert Hernandez,robert.hernandez86@example.com,Canada,Beauty,PayPal,Pending,4,2024-02-19,1246.8,True
+100463,Karen Garcia,karen.garcia68@example.com,United States,Apparel,PayPal,Completed,4,2024-08-27,439.2,True
+100339,Jessica Williams,jessica.williams3@example.com,India,Electronics,Credit Card,Cancelled,1,2024-10-22,133.82,True
+100526,Linda Lopez,linda.lopez98@example.com,Canada,Electronics,Bank Transfer,Cancelled,4,2024-07-27,110.4,True
+100253,Barbara Rodriguez,barbara.rodriguez46@example.com,United Kingdom,Home & Garden,Bank Transfer,Completed,4,2024-03-06,1124.4,True
+100335,Michael Davis,michael.davis72@example.com,Australia,Sports,Debit Card,Cancelled,4,2024-07-17,826.2,True
+100171,Barbara Wilson,barbara.wilson21@example.com,Australia,Home & Garden,Debit Card,Completed,1,2024-06-29,428.91,True
+100574,Michael Miller,michael.miller71@example.com,India,Electronics,Credit Card,Completed,5,2025-03-31,825.75,True
+100670,David Wilson,david.wilson91@example.com,United Kingdom,Sports,PayPal,Completed,3,2024-10-24,183.7,False
+100559,Elizabeth Miller,elizabeth.miller45@example.com,United States,Home & Garden,Debit Card,Completed,4,2024-04-07,59.44,True
+100659,Jessica Hernandez,jessica.hernandez87@example.com,United States,Sports,Credit Card,Completed,1,2024-06-17,241.62,False
+100631,David Rodriguez,david.rodriguez38@example.com,United Kingdom,Beauty,Debit Card,Refunded,2,2025-02-19,184.54,False
+100323,Joseph Rodriguez,joseph.rodriguez4@example.com,Australia,Electronics,Debit Card,Pending,1,2024-11-06,292.39,False
+100696,Thomas Miller,thomas.miller57@example.com,Canada,Sports,Credit Card,Completed,1,2024-10-25,248.66,False
+100249,Jessica Smith,jessica.smith58@example.com,United Kingdom,Apparel,Bank Transfer,Cancelled,4,2024-12-14,1276.08,False
+100376,Mary Williams,mary.williams93@example.com,Canada,Home & Garden,PayPal,Completed,4,,583.92,False
+100525,Barbara Thomas,barbara.thomas73@example.com,India,Home & Garden,Credit Card,Pending,1,2024-10-02,242.71,True
+100517,Mary Miller,mary.miller60@example.com,United States,Apparel,Debit Card,Pending,1,,277.4,False
+100068,John Rodriguez,MISSING,United States,Apparel,Debit Card,Completed,1,2024-02-08,230.53,True
+100354,Patricia Gonzalez,patricia.gonzalez12@example.com,Canada,Sports,Credit Card,Cancelled,6,2025-04-28,1680.54,True
+100607,Barbara Gonzalez,barbara.gonzalez19@example.com,India,Beauty,Debit Card,Completed,6,2024-12-08,1492.02,True
+100042,David Miller,david.miller55@example.com,United States,Electronics,Bank Transfer,Refunded,2,2024-12-16,197.34,True
+100021,Elizabeth Jones,elizabeth.jones8@example.com,Canada,Sports,Credit Card,Pending,5,,112.1,False
+100502,Elizabeth Thomas,elizabeth.thomas20@example.com,Canada,Electronics,Credit Card,Completed,1,2025-03-01,97.23,False
+100125,Charles Martin,charles.martin19@example.com,United States,Electronics,Credit Card,Completed,6,2024-03-16,843.48,False
+100275,Mary Anderson,mary.anderson9@example.com,United States,Apparel,Credit Card,Cancelled,2,2024-08-02,204.78,True
+100357,Sarah Anderson,sarah.anderson23@example.com,Australia,Electronics,Credit Card,Completed,2,2024-07-22,95.88,False
+100232,Elizabeth Davis,elizabeth.davis56@example.com,United Kingdom,Apparel,Credit Card,Pending,5,2025-03-12,378.32,True
+100424,Sarah Martinez,sarah.martinez49@example.com,United States,Sports,Credit Card,Pending,5,2024-01-22,1282.25,True
+100468,Linda Johnson,linda.johnson28@example.com,Canada,Apparel,Credit Card,Completed,6,2025-01-09,458.16,False
+100142,Joseph Rodriguez,joseph.rodriguez71@example.com,United Kingdom,Electronics,Credit Card,Completed,4,2024-03-06,407.72,True
+100216,Jessica Jackson,jessica.jackson2@example.com,United Kingdom,Apparel,PayPal,Completed,2,,378.32,True
+100653,Charles Gonzalez,charles.gonzalez73@example.com,United Kingdom,Home & Garden,Debit Card,Completed,2,2024-04-25,184.12,True
+100387,Mary Miller,mary.miller45@example.com,India,Electronics,Bank Transfer,Cancelled,4,2025-04-02,299.64,True
+100083,Linda Rodriguez,linda.rodriguez48@example.com,Canada,Apparel,Credit Card,Completed,3,2025-02-18,924.18,False
+100374,Sarah Jones,sarah.jones17@example.com,Canada,Apparel,PayPal,Completed,3,2024-01-17,80.07,True
+100354,Elizabeth Johnson,elizabeth.johnson34@example.com,Australia,Electronics,Debit Card,Cancelled,2,2025-04-09,407.72,True
+100412,William Lopez,william.lopez82@example.com,India,Home & Garden,PayPal,Pending,6,2024-01-08,346.92,True
+100643,Jennifer Martin,jennifer.martin80@example.com,India,Home & Garden,Credit Card,Pending,5,2024-06-19,928.85,True
+100586,Jessica Miller,jessica.miller69@example.com,United States,Sports,Debit Card,Completed,5,2024-05-04,1552.25,True
+100316,Robert Wilson,robert.wilson91@example.com,United Kingdom,Electronics,Credit Card,Cancelled,4,2024-09-21,890.28,True
+100476,Patricia Hernandez,patricia.hernandez33@example.com,Canada,Sports,Bank Transfer,Refunded,2,2024-06-02,520.26,True
+100221,Joseph Johnson,joseph.johnson78@example.com,United States,Electronics,Credit Card,Completed,5,2025-04-30,437.55,True
+100449,Patricia Rodriguez,patricia.rodriguez8@example.com,Australia,Electronics,Bank Transfer,Completed,2,2024-03-22,548.1,True
+100663,Richard Smith,richard.smith34@example.com,United Kingdom,Sports,Bank Transfer,Pending,5,2024-03-19,926.05,True
+100126,Thomas Johnson,thomas.johnson47@example.com,Australia,Electronics,Credit Card,Pending,2,2024-03-25,322.84,True
+100544,Barbara Miller,barbara.miller99@example.com,India,Sports,PayPal,Completed,1,2025-03-22,214.24,True
+100241,David Thomas,david.thomas75@example.com,United Kingdom,Electronics,PayPal,Completed,5,2024-01-19,739.45,True
+100581,Susan Jones,susan.jones21@example.com,Canada,Sports,PayPal,Cancelled,6,2024-05-16,443.63,True
+100228,Patricia Lopez,patricia.lopez41@example.com,United Kingdom,Sports,Bank Transfer,Refunded,6,2024-01-08,64.8,True
+100656,James Wilson,james.wilson9@example.com,India,Home & Garden,Credit Card,Pending,4,2025-01-16,1013.04,True
+100316,Robert Smith,robert.smith44@example.com,United States,Home & Garden,Bank Transfer,Completed,4,2024-08-08,470.56,True
+100456,John Brown,john.brown23@example.com,United Kingdom,Apparel,Credit Card,Refunded,5,2025-04-23,391.85,False
+100057,Charles Garcia,charles.garcia60@example.com,United Kingdom,Beauty,Bank Transfer,Cancelled,4,,846.08,True
+100638,William Rodriguez,william.rodriguez13@example.com,India,Apparel,Credit Card,Pending,6,,1547.34,True
+100448,Charles Hernandez,charles.hernandez32@example.com,Canada,Electronics,Bank Transfer,Refunded,3,2024-04-13,130.5,True
+100256,Charles Smith,charles.smith27@example.com,United Kingdom,Sports,Credit Card,Refunded,6,2024-12-25,1472.34,False
+100365,Sarah Gonzalez,sarah.gonzalez57@example.com,India,Beauty,Debit Card,Completed,4,2025-03-19,535.36,True
+100551,James Miller,MISSING,United States,Apparel,PayPal,Pending,4,2025-03-26,555.76,True
+100526,Karen Jones,karen.jones27@example.com,Canada,Home & Garden,Bank Transfer,Completed,5,2025-01-21,1142.3,True
+100703,Joseph Garcia,joseph.garcia25@example.com,United States,Home & Garden,Debit Card,Completed,1,2025-05-27,148.2,True
+100241,Barbara Gonzalez,barbara.gonzalez76@example.com,Canada,Beauty,Credit Card,Pending,6,2025-04-16,979.92,True
+100298,John Jackson,john.jackson30@example.com,Canada,Electronics,Credit Card,Completed,4,2024-02-19,1026.52,True
+100715,Susan Jackson,susan.jackson99@example.com,United Kingdom,Apparel,Credit Card,Cancelled,1,2024-01-08,67.9,False
+100477,Mary Lopez,mary.lopez20@example.com,United States,Electronics,Debit Card,Completed,6,2024-05-23,1031.34,True
+100657,Thomas Martin,thomas.martin65@example.com,Canada,Apparel,Bank Transfer,Pending,6,2024-09-19,589.44,True
+100359,Susan Thomas,susan.thomas38@example.com,Canada,Electronics,Bank Transfer,Pending,3,,212.16,False
+100224,Thomas Thomas,thomas.thomas68@example.com,United States,Apparel,Credit Card,Pending,6,2024-12-01,652.38,False
+100286,Patricia Williams,patricia.williams69@example.com,United Kingdom,Home & Garden,Debit Card,Completed,6,2024-04-23,400.5,True
+100532,Charles Williams,charles.williams48@example.com,United States,Home & Garden,PayPal,Pending,3,2024-09-04,338.07,True
+100212,Sarah Smith,sarah.smith26@example.com,Australia,Apparel,Credit Card,Completed,5,2024-03-14,727.15,False
+100007,Mary Wilson,mary.wilson76@example.com,India,Apparel,Credit Card,Completed,3,2025-02-02,120.25,True
+100211,Elizabeth Johnson,elizabeth.johnson54@example.com,United States,Home & Garden,Credit Card,Completed,6,2025-02-15,782.1,True
+100427,Susan Rodriguez,susan.rodriguez33@example.com,India,Sports,Credit Card,Cancelled,3,2025-01-17,584.7,True
+100002,Charles Gonzalez,charles.gonzalez99@example.com,United States,Electronics,Debit Card,Completed,1,2024-02-08,241.97,False
+100574,Charles Williams,charles.williams84@example.com,India,Electronics,Credit Card,Cancelled,6,2024-09-03,1227.48,True
+100099,Karen Martin,karen.martin95@example.com,United Kingdom,Sports,Credit Card,Pending,1,2024-12-17,136.5,False
+100440,Sarah Martin,sarah.martin57@example.com,United States,Electronics,PayPal,Completed,3,2025-06-21,78.72,True
+100400,Mary Thomas,mary.thomas21@example.com,United Kingdom,Electronics,Credit Card,Completed,6,2025-02-05,1306.44,False
+100310,Mary Anderson,mary.anderson46@example.com,United States,Apparel,Credit Card,Cancelled,5,2024-12-02,575.4,True
+100748,Karen Hernandez,karen.hernandez30@example.com,United States,Apparel,Debit Card,Cancelled,5,,495.45,False
+100734,Jessica Thomas,jessica.thomas84@example.com,India,Beauty,Credit Card,Refunded,3,2025-04-01,366.72,False
+100711,Mary Martin,MISSING,United Kingdom,Apparel,Credit Card,Cancelled,3,2025-06-19,364.56,False
+100494,Karen Moore,karen.moore27@example.com,United States,Home & Garden,Bank Transfer,Completed,1,2025-04-01,428.91,False
+100057,Barbara Taylor,barbara.taylor67@example.com,Australia,Electronics,Bank Transfer,Refunded,6,2024-02-15,1816.92,True
+100581,Joseph Taylor,joseph.taylor12@example.com,United Kingdom,Electronics,Credit Card,Cancelled,6,2024-04-17,991.08,True
+100548,Barbara Brown,barbara.brown55@example.com,India,Electronics,PayPal,Cancelled,2,2025-03-02,624.0,True
+100343,Robert Lopez,robert.lopez77@example.com,United Kingdom,Home & Garden,Credit Card,Cancelled,5,2024-03-05,428.91,True
+100698,Thomas Thomas,thomas.thomas60@example.com,United States,Sports,PayPal,Cancelled,3,2024-12-06,372.87,False
+100477,Linda Johnson,linda.johnson98@example.com,United Kingdom,Home & Garden,Debit Card,Completed,2,,147.34,True
+100697,Joseph Thomas,joseph.thomas6@example.com,India,Beauty,Bank Transfer,Completed,6,,1624.14,True
+100578,Patricia Johnson,patricia.johnson53@example.com,Australia,Beauty,PayPal,Cancelled,1,2024-07-30,247.89,False
+100604,Susan Miller,susan.miller33@example.com,Australia,Home & Garden,PayPal,Pending,6,2025-04-22,262.14,True
+100321,Elizabeth Hernandez,elizabeth.hernandez19@example.com,Canada,Apparel,PayPal,Cancelled,6,2024-12-28,1726.8,True
+100466,James Anderson,james.anderson96@example.com,United States,Apparel,PayPal,Cancelled,1,2025-02-18,217.47,True
+100031,Robert Brown,robert.brown73@example.com,India,Beauty,PayPal,Completed,1,2025-06-22,105.03,False
+100482,Patricia Johnson,patricia.johnson98@example.com,United Kingdom,Sports,Credit Card,Pending,4,2025-02-06,717.08,True
+100327,Mary Garcia,mary.garcia94@example.com,Canada,Apparel,Credit Card,Completed,4,2024-03-28,1097.64,True
+100332,Susan Wilson,susan.wilson31@example.com,United States,Apparel,PayPal,Completed,2,2025-06-07,538.56,True
+100583,Elizabeth Martin,elizabeth.martin29@example.com,India,Sports,Debit Card,Completed,6,2025-03-17,1853.04,True
+100532,Jennifer Martin,jennifer.martin2@example.com,United Kingdom,Electronics,Bank Transfer,Completed,5,2025-05-27,407.72,True
+100206,James Garcia,james.garcia83@example.com,United Kingdom,Apparel,Credit Card,Pending,6,2024-11-07,378.32,True
+100284,Robert Williams,robert.williams71@example.com,United Kingdom,Home & Garden,Bank Transfer,Pending,2,2024-03-17,227.08,False
+100507,Patricia Anderson,patricia.anderson22@example.com,Australia,Electronics,Debit Card,Pending,4,2024-09-02,644.76,False
+100657,Jessica Gonzalez,MISSING,Australia,Apparel,Credit Card,Completed,5,2024-03-10,886.85,True
+100500,Robert Wilson,robert.wilson63@example.com,United States,Beauty,Credit Card,Completed,6,2025-04-04,645.78,True
+100275,Joseph Smith,joseph.smith3@example.com,Australia,Beauty,Credit Card,Completed,6,2024-11-17,1276.68,True
+100012,Elizabeth Hernandez,elizabeth.hernandez32@example.com,United States,Home & Garden,Credit Card,Cancelled,6,2025-01-19,418.14,True
+100123,William Thomas,william.thomas34@example.com,India,Sports,Debit Card,Pending,5,2025-01-07,1509.8,True
+100362,John Martinez,john.martinez94@example.com,Australia,Electronics,Credit Card,Pending,1,2024-05-07,315.19,True
+100236,Jennifer Rodriguez,jennifer.rodriguez78@example.com,United Kingdom,Beauty,Credit Card,Cancelled,3,2024-03-23,859.08,True
+100105,Susan Hernandez,susan.hernandez91@example.com,United States,Sports,Debit Card,Pending,6,2025-03-13,1074.18,False
+100525,Elizabeth Davis,elizabeth.davis42@example.com,Canada,Beauty,Bank Transfer,Pending,2,2024-11-03,593.94,True
+100300,Barbara Williams,barbara.williams47@example.com,United States,Electronics,Credit Card,Refunded,1,2024-12-08,155.41,True
+100205,Michael Gonzalez,michael.gonzalez75@example.com,United States,Electronics,Credit Card,Refunded,3,2024-10-10,807.51,True
+100268,Michael Lopez,michael.lopez51@example.com,Canada,Home & Garden,Debit Card,Pending,6,2024-11-06,428.91,False
+100550,Jessica Lopez,jessica.lopez49@example.com,United States,Electronics,Credit Card,Completed,6,2025-04-11,1735.08,True
+100741,Linda Taylor,linda.taylor21@example.com,United States,Electronics,Debit Card,Completed,3,,151.56,True
+100368,William Thomas,william.thomas22@example.com,United Kingdom,Electronics,Bank Transfer,Cancelled,3,2024-03-23,491.49,True
+100590,Charles Rodriguez,charles.rodriguez62@example.com,India,Electronics,PayPal,Pending,4,2024-03-04,735.96,False
+100272,Barbara Jones,barbara.jones23@example.com,Australia,Beauty,Debit Card,Refunded,3,2025-01-24,374.46,True
+100203,Barbara Lopez,barbara.lopez37@example.com,United Kingdom,Beauty,Bank Transfer,Refunded,1,2024-02-19,104.36,True
+100378,Linda Jones,linda.jones34@example.com,India,Apparel,Bank Transfer,Refunded,4,2024-12-20,679.56,False
+100395,David Garcia,david.garcia56@example.com,India,Electronics,Debit Card,Completed,2,2025-05-23,502.9,True
+100123,Mary Anderson,mary.anderson31@example.com,Canada,Sports,PayPal,Completed,2,2025-05-02,94.88,True
+100261,Richard Hernandez,richard.hernandez76@example.com,Canada,Apparel,Debit Card,Cancelled,1,2024-05-28,264.31,True
+100291,Karen Jones,karen.jones95@example.com,United Kingdom,Electronics,PayPal,Completed,5,2025-03-24,1249.4,True
+100583,Jennifer Moore,jennifer.moore50@example.com,Canada,Beauty,PayPal,Completed,4,2024-08-30,577.36,True
+100228,John Jones,john.jones20@example.com,India,Beauty,Bank Transfer,Completed,6,2025-02-12,1040.16,True
+100270,John Williams,john.williams73@example.com,India,Home & Garden,Bank Transfer,Pending,4,2024-07-06,1197.72,True
+100247,William Anderson,william.anderson84@example.com,United States,Electronics,Credit Card,Completed,4,2025-01-02,548.64,False
+100605,Jessica Brown,MISSING,Australia,Apparel,Credit Card,Completed,2,2024-09-30,108.0,False
+100191,Robert Gonzalez,robert.gonzalez80@example.com,Canada,Beauty,PayPal,Cancelled,1,2025-01-27,101.68,False
+100393,Thomas Miller,thomas.miller24@example.com,Australia,Beauty,PayPal,Refunded,4,,698.72,False
+100458,David Taylor,david.taylor69@example.com,United Kingdom,Home & Garden,Credit Card,Completed,2,2024-04-19,246.18,False
+100182,Barbara Anderson,barbara.anderson88@example.com,United States,Beauty,Credit Card,Completed,5,2024-08-14,412.9,True
+100547,David Davis,david.davis73@example.com,Australia,Beauty,Credit Card,Completed,3,2024-04-30,388.71,True
+100399,Jessica Hernandez,jessica.hernandez31@example.com,India,Apparel,Debit Card,Pending,4,2024-11-06,34.36,True
+100573,Michael Moore,michael.moore25@example.com,United States,Beauty,Credit Card,Cancelled,6,2025-03-06,1578.72,True
+100682,Mary Garcia,mary.garcia64@example.com,Australia,Home & Garden,Bank Transfer,Completed,2,2025-02-02,158.92,True
+100614,Michael Anderson,MISSING,United Kingdom,Home & Garden,Credit Card,Pending,3,2024-11-08,281.13,True
+100160,Jessica Davis,jessica.davis42@example.com,Australia,Home & Garden,Bank Transfer,Refunded,5,2025-03-13,428.91,False
+100700,Mary Williams,mary.williams80@example.com,Canada,Electronics,Bank Transfer,Pending,5,2024-10-14,1006.9,True
+100028,Michael Hernandez,michael.hernandez55@example.com,India,Home & Garden,PayPal,Cancelled,6,2025-01-16,295.26,False
+100178,Patricia Jones,patricia.jones7@example.com,United States,Beauty,Bank Transfer,Completed,2,2024-06-23,577.36,False
+100673,Charles Davis,charles.davis25@example.com,United States,Electronics,Bank Transfer,Completed,2,2025-01-19,134.24,True
+100240,Linda Moore,linda.moore35@example.com,United Kingdom,Sports,Debit Card,Pending,5,2024-10-11,199.5,True
+100733,Elizabeth Smith,elizabeth.smith99@example.com,United States,Beauty,Credit Card,Pending,6,2024-02-21,778.02,True
+100395,Jessica Garcia,jessica.garcia70@example.com,United States,Home & Garden,Bank Transfer,Pending,3,2024-10-19,517.05,True
+100202,Jennifer Moore,jennifer.moore33@example.com,United Kingdom,Beauty,Credit Card,Pending,6,2024-12-11,477.12,True
+100482,Jennifer Martin,jennifer.martin89@example.com,United Kingdom,Apparel,Credit Card,Cancelled,6,2025-05-06,197.34,True
+100066,Barbara Rodriguez,barbara.rodriguez11@example.com,United States,Beauty,Credit Card,Completed,1,2024-11-24,152.21,True
+100014,Richard Lopez,richard.lopez93@example.com,United States,Electronics,Debit Card,Cancelled,1,2025-02-13,155.97,False
+100545,James Williams,james.williams97@example.com,United States,Home & Garden,PayPal,Refunded,6,2025-05-21,1512.24,True
+100318,Elizabeth Davis,elizabeth.davis24@example.com,United States,Beauty,Debit Card,Completed,4,2024-05-09,667.0,True
+100174,Karen Gonzalez,karen.gonzalez26@example.com,United States,Home & Garden,Bank Transfer,Cancelled,1,2025-06-23,18.63,True
+100607,Mary Garcia,mary.garcia88@example.com,Australia,Apparel,PayPal,Refunded,5,2024-12-13,1390.0,True
+100045,Linda Smith,linda.smith68@example.com,Canada,Electronics,Credit Card,Cancelled,3,2024-05-02,257.82,False
+100551,Jennifer Thomas,jennifer.thomas76@example.com,United States,Sports,Bank Transfer,Pending,1,2024-08-16,190.08,True
+100705,Robert Davis,robert.davis4@example.com,United States,Apparel,Bank Transfer,Cancelled,5,2024-12-12,1032.7,True
+100107,Charles Wilson,charles.wilson13@example.com,United Kingdom,Home & Garden,PayPal,Refunded,4,2024-09-05,566.12,False
+100568,William Garcia,william.garcia30@example.com,Australia,Electronics,Bank Transfer,Pending,3,2025-03-25,729.54,False
+100219,Susan Gonzalez,susan.gonzalez87@example.com,India,Home & Garden,Debit Card,Completed,1,2024-10-14,94.77,True
+100741,Barbara Taylor,barbara.taylor47@example.com,Canada,Home & Garden,PayPal,Cancelled,1,2024-12-08,290.41,True
+100209,Susan Miller,susan.miller17@example.com,United Kingdom,Apparel,Bank Transfer,Pending,4,,318.0,True
+100510,Jessica Jackson,jessica.jackson86@example.com,Australia,Home & Garden,PayPal,Completed,1,2024-05-18,156.97,False
+100591,Joseph Davis,joseph.davis29@example.com,United States,Home & Garden,Bank Transfer,Completed,1,2024-08-12,172.62,False
+100091,James Anderson,james.anderson84@example.com,United Kingdom,Home & Garden,Bank Transfer,Completed,5,2024-06-12,1143.3,False
+100460,Richard Jones,richard.jones67@example.com,United Kingdom,Electronics,PayPal,Pending,3,2025-05-09,596.19,False
+100573,Elizabeth Thomas,elizabeth.thomas87@example.com,United States,Electronics,Credit Card,Completed,1,2025-01-13,233.85,True
+100408,Mary Williams,mary.williams65@example.com,India,Electronics,Credit Card,Pending,1,2024-05-09,63.98,False
+100615,Thomas Garcia,thomas.garcia8@example.com,United Kingdom,Sports,Debit Card,Completed,6,2024-10-13,591.0,False
+100534,Joseph Williams,MISSING,Australia,Electronics,Bank Transfer,Cancelled,4,2025-05-10,1180.12,True
+100090,Joseph Jones,joseph.jones15@example.com,Australia,Electronics,Debit Card,Cancelled,1,2024-05-01,95.26,True
+100459,Karen Thomas,karen.thomas59@example.com,Canada,Home & Garden,Credit Card,Pending,2,2024-07-25,199.84,True
+100349,John Miller,john.miller73@example.com,Australia,Electronics,Credit Card,Pending,1,2024-09-01,116.52,True
+100658,Mary Rodriguez,mary.rodriguez41@example.com,United States,Apparel,Debit Card,Completed,6,2024-03-26,314.22,False
+100022,William Rodriguez,william.rodriguez80@example.com,Canada,Home & Garden,Credit Card,Completed,5,2024-12-25,81.25,False
+100443,James Johnson,james.johnson50@example.com,United Kingdom,Apparel,PayPal,Completed,1,2024-08-02,378.32,True
+100743,Joseph Lopez,joseph.lopez94@example.com,United Kingdom,Electronics,Credit Card,Completed,6,2024-07-06,698.58,True
+100407,Patricia Davis,patricia.davis89@example.com,United Kingdom,Electronics,Debit Card,Cancelled,4,2024-03-27,600.08,False
+100024,Elizabeth Thomas,MISSING,Canada,Home & Garden,Credit Card,Cancelled,1,2024-03-13,209.99,True
+100535,Jessica Williams,jessica.williams13@example.com,India,Electronics,Bank Transfer,Cancelled,3,2024-12-01,210.48,False
+100065,Barbara Wilson,barbara.wilson37@example.com,Australia,Apparel,PayPal,Completed,6,2024-09-14,378.32,False
+100409,William Lopez,william.lopez31@example.com,United Kingdom,Electronics,PayPal,Completed,2,2024-08-14,233.96,True
+100491,Joseph Gonzalez,joseph.gonzalez92@example.com,United States,Electronics,Bank Transfer,Cancelled,4,2024-09-15,840.68,True
+100161,Karen Garcia,karen.garcia56@example.com,United States,Sports,Bank Transfer,Completed,2,2024-01-19,178.02,False
+100413,Karen Davis,karen.davis49@example.com,United Kingdom,Beauty,Credit Card,Refunded,6,2024-05-24,69.0,True
+100763,Karen Jones,karen.jones70@example.com,United States,Apparel,Debit Card,Pending,3,2024-07-20,644.67,False
+100427,Mary Lopez,mary.lopez98@example.com,India,Home & Garden,Credit Card,Completed,5,2024-12-23,138.7,True
+100228,Joseph Wilson,joseph.wilson20@example.com,United Kingdom,Home & Garden,PayPal,Refunded,3,2024-05-12,943.95,True
+100678,Robert Taylor,robert.taylor38@example.com,United Kingdom,Apparel,Debit Card,Refunded,1,2024-04-17,316.81,False
+100459,Barbara Brown,barbara.brown51@example.com,United States,Electronics,Credit Card,Cancelled,3,2024-09-18,520.86,True
+100616,Charles Brown,charles.brown19@example.com,United Kingdom,Electronics,Debit Card,Cancelled,4,,123.6,False
+100409,Robert Garcia,robert.garcia34@example.com,Canada,Apparel,PayPal,Completed,5,2024-05-08,1123.0,True
+100264,Barbara Martin,barbara.martin40@example.com,United States,Beauty,PayPal,Pending,3,2024-09-29,744.54,False
+100419,William Jackson,william.jackson94@example.com,United States,Electronics,Debit Card,Completed,5,2025-04-02,1179.75,True
+100563,John Smith,john.smith83@example.com,India,Sports,Debit Card,Completed,2,2024-06-04,427.34,True
+100581,Elizabeth Smith,elizabeth.smith9@example.com,United Kingdom,Sports,Credit Card,Pending,1,2024-01-27,93.38,True
+100304,Elizabeth Jackson,elizabeth.jackson36@example.com,India,Sports,Credit Card,Completed,6,2024-06-28,1220.76,True
+100756,Linda Thomas,linda.thomas40@example.com,United States,Home & Garden,Debit Card,Cancelled,6,2025-03-20,227.46,False
+100219,Barbara Hernandez,barbara.hernandez96@example.com,United Kingdom,Electronics,Debit Card,Completed,4,2025-02-03,348.72,True
+100427,Linda Moore,linda.moore47@example.com,United Kingdom,Beauty,Bank Transfer,Completed,1,2024-10-13,289.69,True
+100011,Linda Garcia,linda.garcia55@example.com,United States,Beauty,PayPal,Completed,6,2024-05-02,577.36,False
+100041,Jennifer Martin,MISSING,United Kingdom,Home & Garden,Bank Transfer,Pending,3,2024-11-30,694.14,False
+100090,Mary Anderson,mary.anderson40@example.com,India,Electronics,Credit Card,Pending,1,2024-07-28,274.21,True
+100126,James Rodriguez,james.rodriguez86@example.com,United Kingdom,Home & Garden,Bank Transfer,Completed,5,2024-11-27,155.25,True
+100654,James Williams,james.williams18@example.com,India,Beauty,Bank Transfer,Completed,1,2024-06-29,56.02,False
+100549,Karen Moore,karen.moore77@example.com,Canada,Electronics,Credit Card,Cancelled,2,2024-11-10,575.54,True
+100171,William Miller,william.miller55@example.com,United Kingdom,Electronics,Bank Transfer,Cancelled,6,2024-07-02,262.92,True
+100199,Karen Garcia,karen.garcia66@example.com,United Kingdom,Electronics,Debit Card,Cancelled,5,2024-10-13,952.0,False
+100206,Jessica Garcia,jessica.garcia86@example.com,India,Electronics,Debit Card,Pending,2,2024-11-11,314.46,True
+100598,Michael Hernandez,michael.hernandez3@example.com,Australia,Apparel,PayPal,Completed,2,2025-05-29,597.48,False
+100757,Karen Rodriguez,karen.rodriguez48@example.com,Canada,Home & Garden,Debit Card,Pending,3,2024-03-04,445.98,False
+100429,Patricia Gonzalez,patricia.gonzalez13@example.com,United Kingdom,Sports,Debit Card,Completed,6,2025-06-21,611.04,True
+100073,Joseph Hernandez,joseph.hernandez11@example.com,United Kingdom,Apparel,Credit Card,Cancelled,4,2024-01-31,295.64,True
+100188,Mary Garcia,mary.garcia88@example.com,Canada,Home & Garden,Debit Card,Pending,6,2025-05-27,729.6,True
+100487,John Garcia,john.garcia76@example.com,Canada,Home & Garden,PayPal,Completed,3,2024-08-04,899.7,False
+100026,Susan Martinez,susan.martinez23@example.com,Australia,Electronics,Debit Card,Cancelled,6,2024-02-24,187.44,False
+100396,John Rodriguez,john.rodriguez70@example.com,Australia,Beauty,Bank Transfer,Pending,5,2024-03-23,882.65,True
+100319,Patricia Martinez,patricia.martinez48@example.com,India,Electronics,Credit Card,Pending,2,2024-09-13,208.46,True
+100663,Richard Gonzalez,richard.gonzalez3@example.com,India,Electronics,PayPal,Cancelled,1,2024-01-11,107.07,True
+100669,Karen Martin,karen.martin36@example.com,United States,Beauty,Credit Card,Completed,3,2024-10-15,409.11,True
+100472,Robert Davis,robert.davis40@example.com,India,Apparel,Credit Card,Completed,4,2024-06-30,762.36,True
+100560,David Williams,david.williams38@example.com,Australia,Electronics,PayPal,Completed,3,2024-07-17,553.95,False
+100386,Joseph Wilson,joseph.wilson57@example.com,United States,Electronics,Debit Card,Completed,6,2024-04-26,269.64,True
+100467,Patricia Wilson,patricia.wilson38@example.com,United States,Sports,Debit Card,Completed,3,2024-09-25,277.08,False
+100750,Richard Rodriguez,richard.rodriguez53@example.com,United States,Sports,Bank Transfer,Completed,1,2025-01-25,145.94,True
